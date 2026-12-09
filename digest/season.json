@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:04:37.597098+00:00",
+  "generated_at": "2026-12-09T02:18:56.867520+00:00",
   "league": {
     "name": "Almost all Americans",
     "id": 683383,
@@ -1680,7 +1680,7 @@
           "multiplier": 1,
           "raw_points": 1,
           "minutes": 90,
-          "owned_pct": 7.3,
+          "owned_pct": 7.4,
           "form": 3.8,
           "recent_form": [
             6,
@@ -1703,7 +1703,7 @@
           "multiplier": 1,
           "raw_points": 2,
           "minutes": 60,
-          "owned_pct": 41.8,
+          "owned_pct": 41.7,
           "form": 0.8,
           "recent_form": [
             1,
@@ -1841,7 +1841,7 @@
           "multiplier": 1,
           "raw_points": 2,
           "minutes": 90,
-          "owned_pct": 21.6,
+          "owned_pct": 21.7,
           "form": 8.2,
           "recent_form": [
             7,
@@ -1887,7 +1887,7 @@
           "multiplier": 1,
           "raw_points": 2,
           "minutes": 90,
-          "owned_pct": 31.7,
+          "owned_pct": 31.6,
           "form": 4.2,
           "recent_form": [
             6,
@@ -2050,8 +2050,8 @@
           "recent_form": [],
           "gw": 1,
           "owner_manager_id": 16,
-          "status": "d",
-          "news": "Unspecified injury - 75% chance of playing"
+          "status": "a",
+          "news": ""
         },
         {
           "player_id": 356,
@@ -2140,7 +2140,7 @@
           "multiplier": 1,
           "raw_points": 2,
           "minutes": 90,
-          "owned_pct": 14.2,
+          "owned_pct": 14.3,
           "form": 6.5,
           "recent_form": [],
           "gw": 1,
@@ -2322,8 +2322,8 @@
           ],
           "gw": 2,
           "owner_manager_id": 16,
-          "status": "d",
-          "news": "Unspecified injury - 75% chance of playing"
+          "status": "a",
+          "news": ""
         },
         {
           "player_id": 356,
@@ -2462,7 +2462,7 @@
           "multiplier": 1,
           "raw_points": 13,
           "minutes": 90,
-          "owned_pct": 14.2,
+          "owned_pct": 14.3,
           "form": 6.5,
           "recent_form": [
             2
@@ -2641,8 +2641,8 @@
           ],
           "gw": 3,
           "owner_manager_id": 16,
-          "status": "d",
-          "news": "Unspecified injury - 75% chance of playing"
+          "status": "a",
+          "news": ""
         },
         {
           "player_id": 356,
@@ -2765,7 +2765,7 @@
           "multiplier": 1,
           "raw_points": 3,
           "minutes": 65,
-          "owned_pct": 21.4,
+          "owned_pct": 21.3,
           "form": 0.5,
           "recent_form": [
             8,
@@ -2787,7 +2787,7 @@
           "multiplier": 1,
           "raw_points": 3,
           "minutes": 90,
-          "owned_pct": 14.2,
+          "owned_pct": 14.3,
           "form": 6.5,
           "recent_form": [
             2,
@@ -3104,7 +3104,7 @@
           "multiplier": 1,
           "raw_points": 8,
           "minutes": 90,
-          "owned_pct": 14.2,
+          "owned_pct": 14.3,
           "form": 6.5,
           "recent_form": [
             2,
@@ -3127,7 +3127,7 @@
           "multiplier": 1,
           "raw_points": 1,
           "minutes": 45,
-          "owned_pct": 21.4,
+          "owned_pct": 21.3,
           "form": 0.5,
           "recent_form": [
             8,
@@ -3274,8 +3274,8 @@
           ],
           "gw": 4,
           "owner_manager_id": 16,
-          "status": "d",
-          "news": "Unspecified injury - 75% chance of playing"
+          "status": "a",
+          "news": ""
         }
       ],
       "5": [
@@ -3451,7 +3451,7 @@
           "multiplier": 1,
           "raw_points": 2,
           "minutes": 90,
-          "owned_pct": 14.2,
+          "owned_pct": 14.3,
           "form": 6.5,
           "recent_form": [
             13,
@@ -3474,7 +3474,7 @@
           "multiplier": 1,
           "raw_points": 8,
           "minutes": 84,
-          "owned_pct": 21.4,
+          "owned_pct": 21.3,
           "form": 0.5,
           "recent_form": [
             14,
@@ -3621,8 +3621,8 @@
           ],
           "gw": 5,
           "owner_manager_id": 16,
-          "status": "d",
-          "news": "Unspecified injury - 75% chance of playing"
+          "status": "a",
+          "news": ""
         }
       ],
       "6": [
@@ -3715,8 +3715,8 @@
           ],
           "gw": 6,
           "owner_manager_id": 16,
-          "status": "d",
-          "news": "Unspecified injury - 75% chance of playing"
+          "status": "a",
+          "news": ""
         },
         {
           "player_id": 427,
@@ -3775,7 +3775,7 @@
           "multiplier": 1,
           "raw_points": 10,
           "minutes": 90,
-          "owned_pct": 21.4,
+          "owned_pct": 21.3,
           "form": 0.5,
           "recent_form": [
             3,
@@ -3798,7 +3798,7 @@
           "multiplier": 1,
           "raw_points": 2,
           "minutes": 90,
-          "owned_pct": 14.2,
+          "owned_pct": 14.3,
           "form": 6.5,
           "recent_form": [
             3,
@@ -4053,7 +4053,7 @@
           "multiplier": 1,
           "raw_points": 6,
           "minutes": 90,
-          "owned_pct": 41.8,
+          "owned_pct": 41.7,
           "form": 0.8,
           "recent_form": [
             6,
@@ -4145,7 +4145,7 @@
           "multiplier": 1,
           "raw_points": 2,
           "minutes": 90,
-          "owned_pct": 21.6,
+          "owned_pct": 21.7,
           "form": 8.2,
           "recent_form": [
             2,
@@ -4306,7 +4306,7 @@
           "multiplier": 0,
           "raw_points": 10,
           "minutes": 78,
-          "owned_pct": 37.9,
+          "owned_pct": 37.8,
           "form": 5.2,
           "recent_form": [
             8,
@@ -4377,7 +4377,7 @@
           "multiplier": 1,
           "raw_points": 1,
           "minutes": 22,
-          "owned_pct": 41.8,
+          "owned_pct": 41.7,
           "form": 0.8,
           "recent_form": [
             1,
@@ -4469,7 +4469,7 @@
           "multiplier": 1,
           "raw_points": 8,
           "minutes": 76,
-          "owned_pct": 21.6,
+          "owned_pct": 21.7,
           "form": 8.2,
           "recent_form": [
             9,
@@ -4515,7 +4515,7 @@
           "multiplier": 1,
           "raw_points": 10,
           "minutes": 86,
-          "owned_pct": 37.9,
+          "owned_pct": 37.8,
           "form": 5.2,
           "recent_form": [
             2,
@@ -4747,7 +4747,7 @@
           "multiplier": 1,
           "raw_points": 6,
           "minutes": 90,
-          "owned_pct": 41.8,
+          "owned_pct": 41.7,
           "form": 0.8,
           "recent_form": [
             9,
@@ -4816,7 +4816,7 @@
           "multiplier": 1,
           "raw_points": 3,
           "minutes": 90,
-          "owned_pct": 37.9,
+          "owned_pct": 37.8,
           "form": 5.2,
           "recent_form": [
             1,
@@ -4885,7 +4885,7 @@
           "multiplier": 1,
           "raw_points": 2,
           "minutes": 90,
-          "owned_pct": 21.6,
+          "owned_pct": 21.7,
           "form": 8.2,
           "recent_form": [
             2,
@@ -5071,7 +5071,7 @@
           "multiplier": 1,
           "raw_points": 6,
           "minutes": 68,
-          "owned_pct": 41.8,
+          "owned_pct": 41.7,
           "form": 0.8,
           "recent_form": [
             6,
@@ -5163,7 +5163,7 @@
           "multiplier": 1,
           "raw_points": 3,
           "minutes": 90,
-          "owned_pct": 37.9,
+          "owned_pct": 37.8,
           "form": 5.2,
           "recent_form": [
             10,
@@ -5255,7 +5255,7 @@
           "multiplier": 1,
           "raw_points": 11,
           "minutes": 85,
-          "owned_pct": 33.2,
+          "owned_pct": 33.1,
           "form": 1.8,
           "recent_form": [
             2,
@@ -5301,7 +5301,7 @@
           "multiplier": 0,
           "raw_points": 2,
           "minutes": 90,
-          "owned_pct": 21.6,
+          "owned_pct": 21.7,
           "form": 8.2,
           "recent_form": [
             2,
@@ -5418,7 +5418,7 @@
           "multiplier": 1,
           "raw_points": 1,
           "minutes": 90,
-          "owned_pct": 41.8,
+          "owned_pct": 41.7,
           "form": 0.8,
           "recent_form": [
             1,
@@ -5510,7 +5510,7 @@
           "multiplier": 1,
           "raw_points": 8,
           "minutes": 90,
-          "owned_pct": 37.9,
+          "owned_pct": 37.8,
           "form": 5.2,
           "recent_form": [
             10,
@@ -5602,7 +5602,7 @@
           "multiplier": 1,
           "raw_points": 2,
           "minutes": 72,
-          "owned_pct": 33.2,
+          "owned_pct": 33.1,
           "form": 1.8,
           "recent_form": [
             13,
@@ -5671,7 +5671,7 @@
           "multiplier": 0,
           "raw_points": 7,
           "minutes": 90,
-          "owned_pct": 21.6,
+          "owned_pct": 21.7,
           "form": 8.2,
           "recent_form": [
             8,
@@ -5765,7 +5765,7 @@
           "multiplier": 1,
           "raw_points": 0,
           "minutes": 45,
-          "owned_pct": 41.8,
+          "owned_pct": 41.7,
           "form": 0.8,
           "recent_form": [
             6,
@@ -5949,7 +5949,7 @@
           "multiplier": 1,
           "raw_points": 7,
           "minutes": 84,
-          "owned_pct": 31.7,
+          "owned_pct": 31.6,
           "form": 4.2,
           "recent_form": [
             9,
@@ -5995,7 +5995,7 @@
           "multiplier": 0,
           "raw_points": 9,
           "minutes": 90,
-          "owned_pct": 21.6,
+          "owned_pct": 21.7,
           "form": 8.2,
           "recent_form": [
             2,
@@ -6135,7 +6135,7 @@
           "multiplier": 1,
           "raw_points": 4,
           "minutes": 90,
-          "owned_pct": 7.3,
+          "owned_pct": 7.4,
           "form": 3.8,
           "recent_form": [
             4,
@@ -6181,7 +6181,7 @@
           "multiplier": 1,
           "raw_points": 15,
           "minutes": 90,
-          "owned_pct": 21.6,
+          "owned_pct": 21.7,
           "form": 8.2,
           "recent_form": [
             2,
@@ -6296,7 +6296,7 @@
           "multiplier": 1,
           "raw_points": 2,
           "minutes": 78,
-          "owned_pct": 31.7,
+          "owned_pct": 31.6,
           "form": 4.2,
           "recent_form": [
             9,
@@ -6342,7 +6342,7 @@
           "multiplier": 1,
           "raw_points": 0,
           "minutes": 0,
-          "owned_pct": 41.8,
+          "owned_pct": 41.7,
           "form": 0.8,
           "recent_form": [
             6,
@@ -6436,7 +6436,7 @@
           "multiplier": 1,
           "raw_points": 1,
           "minutes": 90,
-          "owned_pct": 7.3,
+          "owned_pct": 7.4,
           "form": 3.8,
           "recent_form": [
             6,
@@ -6459,7 +6459,7 @@
           "multiplier": 1,
           "raw_points": 2,
           "minutes": 60,
-          "owned_pct": 41.8,
+          "owned_pct": 41.7,
           "form": 0.8,
           "recent_form": [
             1,
@@ -6597,7 +6597,7 @@
           "multiplier": 1,
           "raw_points": 2,
           "minutes": 90,
-          "owned_pct": 21.6,
+          "owned_pct": 21.7,
           "form": 8.2,
           "recent_form": [
             7,
@@ -6643,7 +6643,7 @@
           "multiplier": 1,
           "raw_points": 2,
           "minutes": 90,
-          "owned_pct": 31.7,
+          "owned_pct": 31.6,
           "form": 4.2,
           "recent_form": [
             6,
@@ -7532,7 +7532,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 75,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               8,
@@ -7555,7 +7555,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               2,
@@ -7601,7 +7601,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 59,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               2,
@@ -7693,7 +7693,7 @@
             "multiplier": 0,
             "raw_points": 2,
             "minutes": 60,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -7744,7 +7744,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [],
             "gw": 1,
@@ -7768,8 +7768,8 @@
             "recent_form": [],
             "gw": 1,
             "owner_manager_id": 9,
-            "status": "d",
-            "news": "Unspecified injury - 50% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 4,
@@ -8010,7 +8010,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 80,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [],
             "gw": 1,
@@ -8059,8 +8059,8 @@
             ],
             "gw": 2,
             "owner_manager_id": 9,
-            "status": "d",
-            "news": "Unspecified injury - 50% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 4,
@@ -8094,7 +8094,7 @@
             "multiplier": 1,
             "raw_points": 11,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9
@@ -8262,7 +8262,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6
@@ -8348,7 +8348,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6,
@@ -8378,8 +8378,8 @@
             ],
             "gw": 3,
             "owner_manager_id": 9,
-            "status": "d",
-            "news": "Unspecified injury - 50% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 4,
@@ -8414,7 +8414,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 66,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9,
@@ -8458,7 +8458,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               2,
@@ -8680,7 +8680,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6,
@@ -8749,7 +8749,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9,
@@ -8795,7 +8795,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               2,
@@ -8965,8 +8965,8 @@
             ],
             "gw": 4,
             "owner_manager_id": 9,
-            "status": "d",
-            "news": "Unspecified injury - 50% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 290,
@@ -9096,7 +9096,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               11,
@@ -9128,8 +9128,8 @@
             ],
             "gw": 5,
             "owner_manager_id": 9,
-            "status": "d",
-            "news": "Unspecified injury - 50% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 124,
@@ -9188,7 +9188,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               13,
@@ -9280,7 +9280,7 @@
             "multiplier": 0,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               0,
@@ -9443,7 +9443,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 81,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               2,
@@ -9489,7 +9489,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               3,
@@ -9790,7 +9790,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -9997,7 +9997,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               8,
@@ -10137,7 +10137,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 22,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -10229,7 +10229,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               2,
@@ -10461,7 +10461,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9,
@@ -10576,7 +10576,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               2,
@@ -10645,7 +10645,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 90,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               9,
@@ -10808,7 +10808,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 68,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -10946,7 +10946,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               10,
@@ -10992,7 +10992,7 @@
             "multiplier": 1,
             "raw_points": 11,
             "minutes": 85,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               2,
@@ -11155,7 +11155,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -11293,7 +11293,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               10,
@@ -11339,7 +11339,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 72,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               13,
@@ -11594,7 +11594,7 @@
             "multiplier": 1,
             "raw_points": 10,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               3,
@@ -11663,7 +11663,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 82,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               9,
@@ -11755,7 +11755,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 45,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -11941,7 +11941,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 28,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               3,
@@ -12010,7 +12010,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 73,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               11,
@@ -12079,7 +12079,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -12288,7 +12288,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 75,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               8,
@@ -12311,7 +12311,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               2,
@@ -12357,7 +12357,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 59,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               2,
@@ -12449,7 +12449,7 @@
             "multiplier": 0,
             "raw_points": 2,
             "minutes": 60,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -12885,7 +12885,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               2,
@@ -12977,7 +12977,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 21.6,
+            "owned_pct": 21.7,
             "form": 8.2,
             "recent_form": [
               7,
@@ -13023,7 +13023,7 @@
             "multiplier": 2,
             "raw_points": 2,
             "minutes": 75,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               8,
@@ -13115,7 +13115,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 59,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               2,
@@ -13273,7 +13273,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 80,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [],
             "gw": 1,
@@ -13330,7 +13330,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [],
             "gw": 1,
@@ -13468,8 +13468,8 @@
             "recent_form": [],
             "gw": 1,
             "owner_manager_id": 2,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 306,
@@ -13564,7 +13564,7 @@
             "multiplier": 1,
             "raw_points": 11,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9
@@ -13613,8 +13613,8 @@
             ],
             "gw": 2,
             "owner_manager_id": 2,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 557,
@@ -13774,7 +13774,7 @@
             "multiplier": 0,
             "raw_points": 13,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               2
@@ -13839,7 +13839,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6,
@@ -13883,7 +13883,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 66,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9,
@@ -13927,7 +13927,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 65,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               8,
@@ -14015,7 +14015,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               2,
@@ -14111,8 +14111,8 @@
             ],
             "gw": 3,
             "owner_manager_id": 2,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 306,
@@ -14171,7 +14171,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6,
@@ -14217,7 +14217,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9,
@@ -14263,7 +14263,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 45,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               8,
@@ -14355,7 +14355,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               2,
@@ -14456,8 +14456,8 @@
             ],
             "gw": 4,
             "owner_manager_id": 2,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 306,
@@ -14518,7 +14518,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               0,
@@ -14564,7 +14564,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               11,
@@ -14619,8 +14619,8 @@
             ],
             "gw": 5,
             "owner_manager_id": 2,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 399,
@@ -14633,7 +14633,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 84,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               14,
@@ -14656,7 +14656,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               13,
@@ -14865,7 +14865,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               3,
@@ -14911,7 +14911,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 81,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               2,
@@ -14957,7 +14957,7 @@
             "multiplier": 1,
             "raw_points": 10,
             "minutes": 90,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               3,
@@ -15049,7 +15049,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               3,
@@ -15150,8 +15150,8 @@
             ],
             "gw": 6,
             "owner_manager_id": 2,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 306,
@@ -15212,7 +15212,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               8,
@@ -15258,7 +15258,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -15488,7 +15488,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               8,
@@ -15511,7 +15511,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               1,
@@ -15559,7 +15559,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6,
@@ -15605,7 +15605,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 22,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -15674,7 +15674,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 45,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               8,
@@ -15697,7 +15697,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               2,
@@ -15743,7 +15743,7 @@
             "multiplier": 1,
             "raw_points": 10,
             "minutes": 86,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               2,
@@ -15906,7 +15906,7 @@
             "multiplier": 1,
             "raw_points": 11,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               9,
@@ -15952,7 +15952,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9,
@@ -15998,7 +15998,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 35,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               10,
@@ -16021,7 +16021,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               2,
@@ -16090,7 +16090,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               1,
@@ -16253,7 +16253,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6,
@@ -16345,7 +16345,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 68,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -16437,7 +16437,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               10,
@@ -16529,7 +16529,7 @@
             "multiplier": 0,
             "raw_points": 5,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               0,
@@ -16600,7 +16600,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               2,
@@ -16669,7 +16669,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -16761,7 +16761,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               10,
@@ -16784,7 +16784,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               2,
@@ -16830,7 +16830,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 72,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               13,
@@ -16947,7 +16947,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               11,
@@ -17016,7 +17016,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 45,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -17108,7 +17108,7 @@
             "multiplier": 1,
             "raw_points": 10,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               3,
@@ -17177,7 +17177,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 82,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               9,
@@ -17294,7 +17294,7 @@
             "multiplier": 1,
             "raw_points": 10,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6,
@@ -17478,7 +17478,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 28,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               3,
@@ -17524,7 +17524,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 73,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               11,
@@ -17641,7 +17641,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               2,
@@ -17733,7 +17733,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 21.6,
+            "owned_pct": 21.7,
             "form": 8.2,
             "recent_form": [
               7,
@@ -17779,7 +17779,7 @@
             "multiplier": 2,
             "raw_points": 2,
             "minutes": 75,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               8,
@@ -17871,7 +17871,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 59,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               2,
@@ -18337,7 +18337,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 60,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -18675,7 +18675,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 80,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [],
             "gw": 1,
@@ -18968,7 +18968,7 @@
             "multiplier": 1,
             "raw_points": 11,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9
@@ -19288,7 +19288,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 66,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9,
@@ -19623,7 +19623,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9,
@@ -19970,7 +19970,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               11,
@@ -20317,7 +20317,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 81,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               2,
@@ -20664,7 +20664,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -21011,7 +21011,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 22,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -21358,7 +21358,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9,
@@ -21705,7 +21705,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 68,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -22052,7 +22052,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -22399,7 +22399,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 45,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -22953,7 +22953,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -23093,7 +23093,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 60,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -23614,7 +23614,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 60,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -23683,7 +23683,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 75,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               8,
@@ -23729,7 +23729,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 21.6,
+            "owned_pct": 21.7,
             "form": 8.2,
             "recent_form": [
               7,
@@ -23775,7 +23775,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 59,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               2,
@@ -23960,7 +23960,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 80,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [],
             "gw": 1,
@@ -24003,8 +24003,8 @@
             "recent_form": [],
             "gw": 1,
             "owner_manager_id": 1,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 427,
@@ -24249,7 +24249,7 @@
             "multiplier": 1,
             "raw_points": 11,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9
@@ -24298,8 +24298,8 @@
             ],
             "gw": 2,
             "owner_manager_id": 1,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 427,
@@ -24567,7 +24567,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 66,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9,
@@ -24619,8 +24619,8 @@
             ],
             "gw": 3,
             "owner_manager_id": 1,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 427,
@@ -24900,7 +24900,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9,
@@ -25162,8 +25162,8 @@
             ],
             "gw": 4,
             "owner_manager_id": 1,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 534,
@@ -25247,7 +25247,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               11,
@@ -25594,7 +25594,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 81,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               2,
@@ -25732,7 +25732,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 21.6,
+            "owned_pct": 21.7,
             "form": 8.2,
             "recent_form": [
               12,
@@ -25941,7 +25941,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -26288,7 +26288,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 22,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -26449,7 +26449,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 45,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               8,
@@ -26635,7 +26635,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9,
@@ -26704,7 +26704,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               1,
@@ -26773,7 +26773,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 35,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               10,
@@ -26796,7 +26796,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 90,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               9,
@@ -26982,7 +26982,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 68,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -27051,7 +27051,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               10,
@@ -27120,7 +27120,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 90,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               0,
@@ -27143,7 +27143,7 @@
             "multiplier": 1,
             "raw_points": 11,
             "minutes": 85,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               2,
@@ -27329,7 +27329,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -27398,7 +27398,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               10,
@@ -27467,7 +27467,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 20,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               0,
@@ -27490,7 +27490,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 72,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               13,
@@ -27676,7 +27676,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 45,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -27768,7 +27768,7 @@
             "multiplier": 1,
             "raw_points": 10,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               3,
@@ -27860,7 +27860,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 82,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               9,
@@ -27929,7 +27929,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               1,
@@ -28092,7 +28092,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 28,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               3,
@@ -28207,7 +28207,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 73,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               11,
@@ -28299,7 +28299,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -28370,7 +28370,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 60,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -28439,7 +28439,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 75,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               8,
@@ -28485,7 +28485,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 21.6,
+            "owned_pct": 21.7,
             "form": 8.2,
             "recent_form": [
               7,
@@ -28531,7 +28531,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 59,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               2,
@@ -29039,7 +29039,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 7.3,
+            "owned_pct": 7.4,
             "form": 3.8,
             "recent_form": [
               6,
@@ -29062,7 +29062,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 60,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -29200,7 +29200,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 21.6,
+            "owned_pct": 21.7,
             "form": 8.2,
             "recent_form": [
               7,
@@ -29246,7 +29246,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 31.7,
+            "owned_pct": 31.6,
             "form": 4.2,
             "recent_form": [
               6,
@@ -29409,8 +29409,8 @@
             "recent_form": [],
             "gw": 1,
             "owner_manager_id": 16,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 356,
@@ -29499,7 +29499,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [],
             "gw": 1,
@@ -29681,8 +29681,8 @@
             ],
             "gw": 2,
             "owner_manager_id": 16,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 356,
@@ -29821,7 +29821,7 @@
             "multiplier": 1,
             "raw_points": 13,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               2
@@ -30000,8 +30000,8 @@
             ],
             "gw": 3,
             "owner_manager_id": 16,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 356,
@@ -30124,7 +30124,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 65,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               8,
@@ -30146,7 +30146,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               2,
@@ -30463,7 +30463,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               2,
@@ -30486,7 +30486,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 45,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               8,
@@ -30633,8 +30633,8 @@
             ],
             "gw": 4,
             "owner_manager_id": 16,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           }
         ],
         "5": [
@@ -30810,7 +30810,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               13,
@@ -30833,7 +30833,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 84,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               14,
@@ -30980,8 +30980,8 @@
             ],
             "gw": 5,
             "owner_manager_id": 16,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           }
         ],
         "6": [
@@ -31074,8 +31074,8 @@
             ],
             "gw": 6,
             "owner_manager_id": 16,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 427,
@@ -31134,7 +31134,7 @@
             "multiplier": 1,
             "raw_points": 10,
             "minutes": 90,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               3,
@@ -31157,7 +31157,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               3,
@@ -31412,7 +31412,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -31504,7 +31504,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 21.6,
+            "owned_pct": 21.7,
             "form": 8.2,
             "recent_form": [
               2,
@@ -31665,7 +31665,7 @@
             "multiplier": 0,
             "raw_points": 10,
             "minutes": 78,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               8,
@@ -31736,7 +31736,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 22,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -31828,7 +31828,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 76,
-            "owned_pct": 21.6,
+            "owned_pct": 21.7,
             "form": 8.2,
             "recent_form": [
               9,
@@ -31874,7 +31874,7 @@
             "multiplier": 1,
             "raw_points": 10,
             "minutes": 86,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               2,
@@ -32106,7 +32106,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9,
@@ -32175,7 +32175,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               1,
@@ -32244,7 +32244,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 21.6,
+            "owned_pct": 21.7,
             "form": 8.2,
             "recent_form": [
               2,
@@ -32430,7 +32430,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 68,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -32522,7 +32522,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               10,
@@ -32614,7 +32614,7 @@
             "multiplier": 1,
             "raw_points": 11,
             "minutes": 85,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               2,
@@ -32660,7 +32660,7 @@
             "multiplier": 0,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 21.6,
+            "owned_pct": 21.7,
             "form": 8.2,
             "recent_form": [
               2,
@@ -32777,7 +32777,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -32869,7 +32869,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               10,
@@ -32961,7 +32961,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 72,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               13,
@@ -33030,7 +33030,7 @@
             "multiplier": 0,
             "raw_points": 7,
             "minutes": 90,
-            "owned_pct": 21.6,
+            "owned_pct": 21.7,
             "form": 8.2,
             "recent_form": [
               8,
@@ -33124,7 +33124,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 45,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -33308,7 +33308,7 @@
             "multiplier": 1,
             "raw_points": 7,
             "minutes": 84,
-            "owned_pct": 31.7,
+            "owned_pct": 31.6,
             "form": 4.2,
             "recent_form": [
               9,
@@ -33354,7 +33354,7 @@
             "multiplier": 0,
             "raw_points": 9,
             "minutes": 90,
-            "owned_pct": 21.6,
+            "owned_pct": 21.7,
             "form": 8.2,
             "recent_form": [
               2,
@@ -33494,7 +33494,7 @@
             "multiplier": 1,
             "raw_points": 4,
             "minutes": 90,
-            "owned_pct": 7.3,
+            "owned_pct": 7.4,
             "form": 3.8,
             "recent_form": [
               4,
@@ -33540,7 +33540,7 @@
             "multiplier": 1,
             "raw_points": 15,
             "minutes": 90,
-            "owned_pct": 21.6,
+            "owned_pct": 21.7,
             "form": 8.2,
             "recent_form": [
               2,
@@ -33655,7 +33655,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 78,
-            "owned_pct": 31.7,
+            "owned_pct": 31.6,
             "form": 4.2,
             "recent_form": [
               9,
@@ -33701,7 +33701,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -33795,7 +33795,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 7.3,
+            "owned_pct": 7.4,
             "form": 3.8,
             "recent_form": [
               6,
@@ -33818,7 +33818,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 60,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -33956,7 +33956,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 21.6,
+            "owned_pct": 21.7,
             "form": 8.2,
             "recent_form": [
               7,
@@ -34002,7 +34002,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 31.7,
+            "owned_pct": 31.6,
             "form": 4.2,
             "recent_form": [
               6,
@@ -34495,7 +34495,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               2,
@@ -34518,7 +34518,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 60,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -34656,7 +34656,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 75,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               8,
@@ -34725,7 +34725,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 59,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               2,
@@ -34845,7 +34845,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [],
             "gw": 1,
@@ -34864,7 +34864,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 80,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [],
             "gw": 1,
@@ -34907,8 +34907,8 @@
             "recent_form": [],
             "gw": 1,
             "owner_manager_id": 10,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 473,
@@ -35153,7 +35153,7 @@
             "multiplier": 1,
             "raw_points": 11,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9
@@ -35202,8 +35202,8 @@
             ],
             "gw": 2,
             "owner_manager_id": 10,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 426,
@@ -35363,7 +35363,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6
@@ -35449,7 +35449,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6,
@@ -35471,7 +35471,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 66,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9,
@@ -35523,8 +35523,8 @@
             ],
             "gw": 3,
             "owner_manager_id": 10,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 426,
@@ -35625,7 +35625,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 65,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               8,
@@ -35781,7 +35781,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6,
@@ -35804,7 +35804,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9,
@@ -35965,7 +35965,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 45,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               8,
@@ -36066,8 +36066,8 @@
             ],
             "gw": 4,
             "owner_manager_id": 10,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 259,
@@ -36128,7 +36128,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               0,
@@ -36151,7 +36151,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               11,
@@ -36335,7 +36335,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 84,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               14,
@@ -36475,7 +36475,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               3,
@@ -36498,7 +36498,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 81,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               2,
@@ -36774,7 +36774,7 @@
             "multiplier": 0,
             "raw_points": 10,
             "minutes": 90,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               3,
@@ -36822,7 +36822,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               8,
@@ -36845,7 +36845,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -37098,7 +37098,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               1,
@@ -37169,7 +37169,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6,
@@ -37192,7 +37192,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 22,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -37376,7 +37376,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 45,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               8,
@@ -37516,7 +37516,7 @@
             "multiplier": 1,
             "raw_points": 11,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               9,
@@ -37539,7 +37539,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9,
@@ -37700,7 +37700,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 35,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               10,
@@ -37746,7 +37746,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 90,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               9,
@@ -37863,7 +37863,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6,
@@ -37886,7 +37886,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 68,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -38047,7 +38047,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               10,
@@ -38093,7 +38093,7 @@
             "multiplier": 1,
             "raw_points": 11,
             "minutes": 85,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               2,
@@ -38210,7 +38210,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               2,
@@ -38233,7 +38233,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -38394,7 +38394,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               10,
@@ -38440,7 +38440,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 72,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               13,
@@ -38557,7 +38557,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               11,
@@ -38580,7 +38580,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 45,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -38741,7 +38741,7 @@
             "multiplier": 1,
             "raw_points": 10,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               3,
@@ -38787,7 +38787,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 82,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               9,
@@ -38904,7 +38904,7 @@
             "multiplier": 1,
             "raw_points": 10,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6,
@@ -39065,7 +39065,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 28,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               3,
@@ -39111,7 +39111,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 73,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               11,
@@ -39203,7 +39203,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -39251,7 +39251,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               2,
@@ -39274,7 +39274,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 60,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -39412,7 +39412,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 75,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               8,
@@ -39481,7 +39481,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 59,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               2,
@@ -40062,7 +40062,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 13,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               1,
@@ -41008,7 +41008,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 65,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               8,
@@ -41348,7 +41348,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 45,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               8,
@@ -41695,7 +41695,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 84,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               14,
@@ -42042,7 +42042,7 @@
             "multiplier": 1,
             "raw_points": 10,
             "minutes": 90,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               3,
@@ -42389,7 +42389,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               1,
@@ -42736,7 +42736,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 45,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               8,
@@ -43083,7 +43083,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 35,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               10,
@@ -43430,7 +43430,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 90,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               0,
@@ -43777,7 +43777,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 20,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               0,
@@ -44124,7 +44124,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               1,
@@ -44471,7 +44471,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               9,
@@ -44818,7 +44818,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 13,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               1,
@@ -45282,7 +45282,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 60,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -45305,7 +45305,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               2,
@@ -45397,7 +45397,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 59,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               2,
@@ -45466,7 +45466,7 @@
             "multiplier": 0,
             "raw_points": 9,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               2,
@@ -45582,7 +45582,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 80,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [],
             "gw": 1,
@@ -45606,8 +45606,8 @@
             "recent_form": [],
             "gw": 1,
             "owner_manager_id": 3,
-            "status": "d",
-            "news": "Unspecified injury - 50% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 10,
@@ -45772,7 +45772,7 @@
             "multiplier": 0,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [],
             "gw": 1,
@@ -45871,7 +45871,7 @@
             "multiplier": 1,
             "raw_points": 11,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9
@@ -45920,8 +45920,8 @@
             ],
             "gw": 2,
             "owner_manager_id": 3,
-            "status": "d",
-            "news": "Unspecified injury - 50% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 397,
@@ -46081,7 +46081,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6
@@ -46189,7 +46189,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 66,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9,
@@ -46241,8 +46241,8 @@
             ],
             "gw": 3,
             "owner_manager_id": 3,
-            "status": "d",
-            "news": "Unspecified injury - 50% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 397,
@@ -46409,7 +46409,7 @@
             "multiplier": 0,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6,
@@ -46499,7 +46499,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6,
@@ -46522,7 +46522,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9,
@@ -46869,7 +46869,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               11,
@@ -47099,7 +47099,7 @@
             "multiplier": 0,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               0,
@@ -47216,7 +47216,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 81,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               2,
@@ -47285,7 +47285,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               3,
@@ -47446,7 +47446,7 @@
             "multiplier": 0,
             "raw_points": 9,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               3,
@@ -47563,7 +47563,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -47793,7 +47793,7 @@
             "multiplier": 0,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               8,
@@ -47816,7 +47816,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               8,
@@ -47910,7 +47910,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 22,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -48140,7 +48140,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6,
@@ -48186,7 +48186,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               2,
@@ -48326,7 +48326,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               2,
@@ -48487,7 +48487,7 @@
             "multiplier": 0,
             "raw_points": 11,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               9,
@@ -48510,7 +48510,7 @@
             "multiplier": 0,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9,
@@ -48650,7 +48650,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 68,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -48673,7 +48673,7 @@
             "multiplier": 1,
             "raw_points": 5,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               0,
@@ -48834,7 +48834,7 @@
             "multiplier": 0,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6,
@@ -48997,7 +48997,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -49020,7 +49020,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               2,
@@ -49112,7 +49112,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 72,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               13,
@@ -49181,7 +49181,7 @@
             "multiplier": 0,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               2,
@@ -49275,7 +49275,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               11,
@@ -49367,7 +49367,7 @@
             "multiplier": 1,
             "raw_points": 13,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               2,
@@ -49459,7 +49459,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 82,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               9,
@@ -49551,7 +49551,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 45,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -49783,7 +49783,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               5,
@@ -49806,7 +49806,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 73,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               11,
@@ -49875,7 +49875,7 @@
             "multiplier": 0,
             "raw_points": 10,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6,
@@ -49898,7 +49898,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -50038,7 +50038,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 60,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -50061,7 +50061,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               2,
@@ -50153,7 +50153,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 59,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               2,
@@ -50222,7 +50222,7 @@
             "multiplier": 0,
             "raw_points": 9,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               2,
@@ -50642,7 +50642,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 60,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -50757,7 +50757,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               2,
@@ -52252,7 +52252,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               11,
@@ -52599,7 +52599,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 81,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               2,
@@ -52946,7 +52946,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -53293,7 +53293,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 22,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -53893,7 +53893,7 @@
             "multiplier": 0,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9,
@@ -53987,7 +53987,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 68,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -54334,7 +54334,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -54704,7 +54704,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 45,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -55120,7 +55120,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               5,
@@ -55281,7 +55281,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -55398,7 +55398,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 60,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -55513,7 +55513,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               2,
@@ -56373,8 +56373,8 @@
             "recent_form": [],
             "gw": 1,
             "owner_manager_id": 12,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 154,
@@ -56668,8 +56668,8 @@
             ],
             "gw": 2,
             "owner_manager_id": 12,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 154,
@@ -56989,8 +56989,8 @@
             ],
             "gw": 3,
             "owner_manager_id": 12,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 154,
@@ -57025,7 +57025,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 65,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               8,
@@ -57325,8 +57325,8 @@
             ],
             "gw": 4,
             "owner_manager_id": 12,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 154,
@@ -57362,7 +57362,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 45,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               8,
@@ -61422,7 +61422,7 @@
             "multiplier": 2,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 21.6,
+            "owned_pct": 21.7,
             "form": 8.2,
             "recent_form": [
               7,
@@ -61445,7 +61445,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 75,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               8,
@@ -61468,7 +61468,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 59,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               2,
@@ -61491,7 +61491,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 31.7,
+            "owned_pct": 31.6,
             "form": 4.2,
             "recent_form": [
               6,
@@ -61615,8 +61615,8 @@
             ],
             "gw": 14,
             "owner_manager_id": 15,
-            "status": "d",
-            "news": "Unspecified injury - 50% chance of playing"
+            "status": "a",
+            "news": ""
           }
         ],
         "is_final": true
@@ -61658,8 +61658,8 @@
             "recent_form": [],
             "gw": 1,
             "owner_manager_id": 15,
-            "status": "d",
-            "news": "Unspecified injury - 50% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 229,
@@ -61710,7 +61710,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [],
             "gw": 1,
@@ -61949,8 +61949,8 @@
             ],
             "gw": 2,
             "owner_manager_id": 15,
-            "status": "d",
-            "news": "Unspecified injury - 50% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 229,
@@ -62173,7 +62173,7 @@
             "multiplier": 0,
             "raw_points": 13,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               2
@@ -62268,8 +62268,8 @@
             ],
             "gw": 3,
             "owner_manager_id": 15,
-            "status": "d",
-            "news": "Unspecified injury - 50% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 229,
@@ -62370,7 +62370,7 @@
             "multiplier": 2,
             "raw_points": 3,
             "minutes": 65,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               8,
@@ -62414,7 +62414,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               2,
@@ -62731,7 +62731,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               2,
@@ -62901,8 +62901,8 @@
             ],
             "gw": 4,
             "owner_manager_id": 15,
-            "status": "d",
-            "news": "Unspecified injury - 50% chance of playing"
+            "status": "a",
+            "news": ""
           }
         ],
         "5": [
@@ -63078,7 +63078,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               13,
@@ -63248,8 +63248,8 @@
             ],
             "gw": 5,
             "owner_manager_id": 15,
-            "status": "d",
-            "news": "Unspecified injury - 50% chance of playing"
+            "status": "a",
+            "news": ""
           }
         ],
         "6": [
@@ -63319,8 +63319,8 @@
             ],
             "gw": 6,
             "owner_manager_id": 15,
-            "status": "d",
-            "news": "Unspecified injury - 50% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 4,
@@ -63402,7 +63402,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               3,
@@ -63919,8 +63919,8 @@
             ],
             "gw": 7,
             "owner_manager_id": 15,
-            "status": "d",
-            "news": "Unspecified injury - 50% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 304,
@@ -64036,8 +64036,8 @@
             ],
             "gw": 8,
             "owner_manager_id": 15,
-            "status": "d",
-            "news": "Unspecified injury - 50% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 4,
@@ -64489,7 +64489,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               1,
@@ -64613,8 +64613,8 @@
             ],
             "gw": 9,
             "owner_manager_id": 15,
-            "status": "d",
-            "news": "Unspecified injury - 50% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 165,
@@ -64836,7 +64836,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               10,
@@ -64960,8 +64960,8 @@
             ],
             "gw": 10,
             "owner_manager_id": 15,
-            "status": "d",
-            "news": "Unspecified injury - 50% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 165,
@@ -65183,7 +65183,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               10,
@@ -65206,7 +65206,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 72,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               13,
@@ -65229,7 +65229,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 31.7,
+            "owned_pct": 31.6,
             "form": 4.2,
             "recent_form": [
               6,
@@ -65330,8 +65330,8 @@
             ],
             "gw": 11,
             "owner_manager_id": 15,
-            "status": "d",
-            "news": "Unspecified injury - 50% chance of playing"
+            "status": "a",
+            "news": ""
           }
         ],
         "12": [
@@ -65507,7 +65507,7 @@
             "multiplier": 1,
             "raw_points": 10,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               3,
@@ -65530,7 +65530,7 @@
             "multiplier": 2,
             "raw_points": 2,
             "minutes": 82,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               9,
@@ -65553,7 +65553,7 @@
             "multiplier": 1,
             "raw_points": 7,
             "minutes": 84,
-            "owned_pct": 31.7,
+            "owned_pct": 31.6,
             "form": 4.2,
             "recent_form": [
               9,
@@ -65677,8 +65677,8 @@
             ],
             "gw": 12,
             "owner_manager_id": 15,
-            "status": "d",
-            "news": "Unspecified injury - 50% chance of playing"
+            "status": "a",
+            "news": ""
           }
         ],
         "13": [
@@ -65854,7 +65854,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 28,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               3,
@@ -65900,7 +65900,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 73,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               11,
@@ -65923,7 +65923,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 78,
-            "owned_pct": 31.7,
+            "owned_pct": 31.6,
             "form": 4.2,
             "recent_form": [
               9,
@@ -66024,8 +66024,8 @@
             ],
             "gw": 13,
             "owner_manager_id": 15,
-            "status": "d",
-            "news": "Unspecified injury - 50% chance of playing"
+            "status": "a",
+            "news": ""
           }
         ],
         "14": [
@@ -66178,7 +66178,7 @@
             "multiplier": 2,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 21.6,
+            "owned_pct": 21.7,
             "form": 8.2,
             "recent_form": [
               7,
@@ -66201,7 +66201,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 75,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               8,
@@ -66224,7 +66224,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 59,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               2,
@@ -66247,7 +66247,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 31.7,
+            "owned_pct": 31.6,
             "form": 4.2,
             "recent_form": [
               6,
@@ -66371,8 +66371,8 @@
             ],
             "gw": 14,
             "owner_manager_id": 15,
-            "status": "d",
-            "news": "Unspecified injury - 50% chance of playing"
+            "status": "a",
+            "news": ""
           }
         ]
       },
@@ -66805,7 +66805,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 21.6,
+            "owned_pct": 21.7,
             "form": 8.2,
             "recent_form": [
               7,
@@ -66828,7 +66828,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 75,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               8,
@@ -66897,7 +66897,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 31.7,
+            "owned_pct": 31.6,
             "form": 4.2,
             "recent_form": [
               6,
@@ -66920,7 +66920,7 @@
             "multiplier": 0,
             "raw_points": 9,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               2,
@@ -67041,8 +67041,8 @@
             "recent_form": [],
             "gw": 1,
             "owner_manager_id": 4,
-            "status": "d",
-            "news": "Unspecified injury - 50% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 8,
@@ -67055,7 +67055,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 80,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [],
             "gw": 1,
@@ -67226,7 +67226,7 @@
             "multiplier": 0,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [],
             "gw": 1,
@@ -67332,8 +67332,8 @@
             ],
             "gw": 2,
             "owner_manager_id": 4,
-            "status": "d",
-            "news": "Unspecified injury - 50% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 8,
@@ -67346,7 +67346,7 @@
             "multiplier": 1,
             "raw_points": 11,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9
@@ -67535,7 +67535,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6
@@ -67651,8 +67651,8 @@
             ],
             "gw": 3,
             "owner_manager_id": 4,
-            "status": "d",
-            "news": "Unspecified injury - 50% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 8,
@@ -67665,7 +67665,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 66,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9,
@@ -67863,7 +67863,7 @@
             "multiplier": 0,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6,
@@ -67953,7 +67953,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6,
@@ -67999,7 +67999,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9,
@@ -68346,7 +68346,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               11,
@@ -68553,7 +68553,7 @@
             "multiplier": 0,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               0,
@@ -68647,7 +68647,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               3,
@@ -68693,7 +68693,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 81,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               2,
@@ -68994,7 +68994,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               8,
@@ -69040,7 +69040,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -69364,7 +69364,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 22,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -69594,7 +69594,7 @@
             "multiplier": 0,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6,
@@ -69849,7 +69849,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               1,
@@ -69918,7 +69918,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 75,
-            "owned_pct": 31.7,
+            "owned_pct": 31.6,
             "form": 4.2,
             "recent_form": [
               7,
@@ -69941,7 +69941,7 @@
             "multiplier": 0,
             "raw_points": 11,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               9,
@@ -70035,7 +70035,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6,
@@ -70196,7 +70196,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               10,
@@ -70265,7 +70265,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 84,
-            "owned_pct": 31.7,
+            "owned_pct": 31.6,
             "form": 4.2,
             "recent_form": [
               12,
@@ -70382,7 +70382,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               2,
@@ -70543,7 +70543,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               10,
@@ -70612,7 +70612,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 31.7,
+            "owned_pct": 31.6,
             "form": 4.2,
             "recent_form": [
               6,
@@ -70729,7 +70729,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               11,
@@ -70890,7 +70890,7 @@
             "multiplier": 1,
             "raw_points": 10,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               3,
@@ -70959,7 +70959,7 @@
             "multiplier": 1,
             "raw_points": 7,
             "minutes": 84,
-            "owned_pct": 31.7,
+            "owned_pct": 31.6,
             "form": 4.2,
             "recent_form": [
               9,
@@ -71237,7 +71237,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 28,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               3,
@@ -71283,7 +71283,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 78,
-            "owned_pct": 31.7,
+            "owned_pct": 31.6,
             "form": 4.2,
             "recent_form": [
               9,
@@ -71329,7 +71329,7 @@
             "multiplier": 0,
             "raw_points": 10,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6,
@@ -71561,7 +71561,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 21.6,
+            "owned_pct": 21.7,
             "form": 8.2,
             "recent_form": [
               7,
@@ -71584,7 +71584,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 75,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               8,
@@ -71653,7 +71653,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 31.7,
+            "owned_pct": 31.6,
             "form": 4.2,
             "recent_form": [
               6,
@@ -71676,7 +71676,7 @@
             "multiplier": 0,
             "raw_points": 9,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               2,
@@ -72401,8 +72401,8 @@
             ],
             "gw": 14,
             "owner_manager_id": 17,
-            "status": "d",
-            "news": "Hamstring injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 453,
@@ -72415,7 +72415,7 @@
             "multiplier": 0,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 21.6,
+            "owned_pct": 21.7,
             "form": 8.2,
             "recent_form": [
               7,
@@ -72509,8 +72509,8 @@
             "recent_form": [],
             "gw": 1,
             "owner_manager_id": 17,
-            "status": "d",
-            "news": "Hamstring injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 305,
@@ -73012,8 +73012,8 @@
             ],
             "gw": 2,
             "owner_manager_id": 17,
-            "status": "d",
-            "news": "Hamstring injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 208,
@@ -73122,8 +73122,8 @@
             ],
             "gw": 3,
             "owner_manager_id": 17,
-            "status": "d",
-            "news": "Hamstring injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 31,
@@ -73434,8 +73434,8 @@
             ],
             "gw": 4,
             "owner_manager_id": 17,
-            "status": "d",
-            "news": "Hamstring injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 31,
@@ -73781,8 +73781,8 @@
             ],
             "gw": 5,
             "owner_manager_id": 17,
-            "status": "d",
-            "news": "Hamstring injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 305,
@@ -74128,8 +74128,8 @@
             ],
             "gw": 6,
             "owner_manager_id": 17,
-            "status": "d",
-            "news": "Hamstring injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 305,
@@ -74498,8 +74498,8 @@
             ],
             "gw": 7,
             "owner_manager_id": 17,
-            "status": "d",
-            "news": "Hamstring injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 31,
@@ -75121,8 +75121,8 @@
             ],
             "gw": 8,
             "owner_manager_id": 17,
-            "status": "d",
-            "news": "Hamstring injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           }
         ],
         "9": [
@@ -75468,8 +75468,8 @@
             ],
             "gw": 9,
             "owner_manager_id": 17,
-            "status": "d",
-            "news": "Hamstring injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           }
         ],
         "10": [
@@ -75815,8 +75815,8 @@
             ],
             "gw": 10,
             "owner_manager_id": 17,
-            "status": "d",
-            "news": "Hamstring injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           }
         ],
         "11": [
@@ -76162,8 +76162,8 @@
             ],
             "gw": 11,
             "owner_manager_id": 17,
-            "status": "d",
-            "news": "Hamstring injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           }
         ],
         "12": [
@@ -76463,8 +76463,8 @@
             ],
             "gw": 12,
             "owner_manager_id": 17,
-            "status": "d",
-            "news": "Hamstring injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 123,
@@ -76810,8 +76810,8 @@
             ],
             "gw": 13,
             "owner_manager_id": 17,
-            "status": "d",
-            "news": "Hamstring injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 427,
@@ -77157,8 +77157,8 @@
             ],
             "gw": 14,
             "owner_manager_id": 17,
-            "status": "d",
-            "news": "Hamstring injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 453,
@@ -77171,7 +77171,7 @@
             "multiplier": 0,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 21.6,
+            "owned_pct": 21.7,
             "form": 8.2,
             "recent_form": [
               7,
@@ -77573,7 +77573,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               2,
@@ -77642,7 +77642,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 75,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               8,
@@ -77688,7 +77688,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 59,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               2,
@@ -77734,7 +77734,7 @@
             "multiplier": 0,
             "raw_points": 9,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               2,
@@ -77831,7 +77831,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [],
             "gw": 1,
@@ -77874,8 +77874,8 @@
             "recent_form": [],
             "gw": 1,
             "owner_manager_id": 8,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 8,
@@ -77888,7 +77888,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 80,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [],
             "gw": 1,
@@ -78167,8 +78167,8 @@
             ],
             "gw": 2,
             "owner_manager_id": 8,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 8,
@@ -78181,7 +78181,7 @@
             "multiplier": 1,
             "raw_points": 11,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9
@@ -78349,7 +78349,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6
@@ -78435,7 +78435,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6,
@@ -78465,8 +78465,8 @@
             ],
             "gw": 3,
             "owner_manager_id": 8,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 8,
@@ -78479,7 +78479,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 66,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9,
@@ -78767,7 +78767,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6,
@@ -78813,7 +78813,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9,
@@ -79098,8 +79098,8 @@
             ],
             "gw": 4,
             "owner_manager_id": 8,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           }
         ],
         "5": [
@@ -79160,7 +79160,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               11,
@@ -79367,7 +79367,7 @@
             "multiplier": 0,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               0,
@@ -79445,8 +79445,8 @@
             ],
             "gw": 5,
             "owner_manager_id": 8,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           }
         ],
         "6": [
@@ -79461,7 +79461,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               3,
@@ -79516,8 +79516,8 @@
             ],
             "gw": 6,
             "owner_manager_id": 8,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 8,
@@ -79530,7 +79530,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 81,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               2,
@@ -79808,7 +79808,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               8,
@@ -79831,7 +79831,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -80116,8 +80116,8 @@
             ],
             "gw": 7,
             "owner_manager_id": 8,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 304,
@@ -80201,7 +80201,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 22,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -80316,7 +80316,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               2,
@@ -80408,7 +80408,7 @@
             "multiplier": 0,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6,
@@ -80454,7 +80454,7 @@
             "multiplier": 0,
             "raw_points": 10,
             "minutes": 86,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               2,
@@ -80663,7 +80663,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               2,
@@ -80686,7 +80686,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               1,
@@ -80709,7 +80709,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 90,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               9,
@@ -80755,7 +80755,7 @@
             "multiplier": 0,
             "raw_points": 11,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               9,
@@ -80824,7 +80824,7 @@
             "multiplier": 0,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9,
@@ -80895,7 +80895,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 68,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -81010,7 +81010,7 @@
             "multiplier": 1,
             "raw_points": 5,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               0,
@@ -81033,7 +81033,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               10,
@@ -81056,7 +81056,7 @@
             "multiplier": 1,
             "raw_points": 11,
             "minutes": 85,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               2,
@@ -81102,7 +81102,7 @@
             "multiplier": 0,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6,
@@ -81242,7 +81242,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -81357,7 +81357,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               2,
@@ -81380,7 +81380,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               10,
@@ -81403,7 +81403,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 72,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               13,
@@ -81449,7 +81449,7 @@
             "multiplier": 0,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               2,
@@ -81543,7 +81543,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               11,
@@ -81635,7 +81635,7 @@
             "multiplier": 1,
             "raw_points": 13,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               2,
@@ -81704,7 +81704,7 @@
             "multiplier": 1,
             "raw_points": 10,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               3,
@@ -81727,7 +81727,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 82,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               9,
@@ -82005,7 +82005,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               5,
@@ -82074,7 +82074,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 28,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               3,
@@ -82097,7 +82097,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 73,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               11,
@@ -82143,7 +82143,7 @@
             "multiplier": 0,
             "raw_points": 10,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6,
@@ -82329,7 +82329,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 14.2,
+            "owned_pct": 14.3,
             "form": 6.5,
             "recent_form": [
               2,
@@ -82398,7 +82398,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 75,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               8,
@@ -82444,7 +82444,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 59,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               2,
@@ -82490,7 +82490,7 @@
             "multiplier": 0,
             "raw_points": 9,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               2,
@@ -82961,7 +82961,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 13,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               1,
@@ -83076,7 +83076,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 59,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               2,
@@ -83291,7 +83291,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 27,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [],
             "gw": 1,
@@ -83424,7 +83424,7 @@
             "multiplier": 0,
             "raw_points": 4,
             "minutes": 74,
-            "owned_pct": 31.7,
+            "owned_pct": 31.6,
             "form": 4.2,
             "recent_form": [],
             "gw": 1,
@@ -83567,7 +83567,7 @@
             "multiplier": 1,
             "raw_points": 14,
             "minutes": 81,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               8
@@ -83693,7 +83693,7 @@
             "multiplier": 1,
             "raw_points": 5,
             "minutes": 80,
-            "owned_pct": 31.7,
+            "owned_pct": 31.6,
             "form": 4.2,
             "recent_form": [
               4
@@ -83888,7 +83888,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 65,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               8,
@@ -84020,7 +84020,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 31.7,
+            "owned_pct": 31.6,
             "form": 4.2,
             "recent_form": [
               4,
@@ -84247,7 +84247,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 45,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               8,
@@ -84362,7 +84362,7 @@
             "multiplier": 1,
             "raw_points": 5,
             "minutes": 90,
-            "owned_pct": 31.7,
+            "owned_pct": 31.6,
             "form": 4.2,
             "recent_form": [
               4,
@@ -84571,7 +84571,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 84,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               14,
@@ -84918,7 +84918,7 @@
             "multiplier": 1,
             "raw_points": 10,
             "minutes": 90,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               3,
@@ -85449,7 +85449,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               1,
@@ -85635,7 +85635,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 45,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               8,
@@ -86005,7 +86005,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 35,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               10,
@@ -86306,7 +86306,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 90,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               0,
@@ -86676,7 +86676,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 20,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               0,
@@ -86791,7 +86791,7 @@
             "multiplier": 2,
             "raw_points": 2,
             "minutes": 72,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               13,
@@ -87138,7 +87138,7 @@
             "multiplier": 2,
             "raw_points": 2,
             "minutes": 82,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               9,
@@ -87184,7 +87184,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               1,
@@ -87485,7 +87485,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 73,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               11,
@@ -87554,7 +87554,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               9,
@@ -87717,7 +87717,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 13,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               1,
@@ -87832,7 +87832,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 59,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               2,
@@ -88234,7 +88234,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 60,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -88395,7 +88395,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 75,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               8,
@@ -88441,7 +88441,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 59,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               2,
@@ -88464,7 +88464,7 @@
             "multiplier": 0,
             "raw_points": 9,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               2,
@@ -88561,7 +88561,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [],
             "gw": 1,
@@ -88585,8 +88585,8 @@
             "recent_form": [],
             "gw": 1,
             "owner_manager_id": 6,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 8,
@@ -88599,7 +88599,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 80,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [],
             "gw": 1,
@@ -88848,7 +88848,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6
@@ -88890,7 +88890,7 @@
             "multiplier": 1,
             "raw_points": 11,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9
@@ -89165,7 +89165,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6,
@@ -89187,7 +89187,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 66,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9,
@@ -89497,7 +89497,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6,
@@ -89520,7 +89520,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9,
@@ -89890,7 +89890,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               11,
@@ -90097,7 +90097,7 @@
             "multiplier": 0,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               0,
@@ -90191,7 +90191,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               3,
@@ -90237,7 +90237,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 81,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               2,
@@ -90538,7 +90538,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               8,
@@ -90561,7 +90561,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -90885,7 +90885,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6,
@@ -90931,7 +90931,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 22,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -91278,7 +91278,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9,
@@ -91347,7 +91347,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               1,
@@ -91439,7 +91439,7 @@
             "multiplier": 2,
             "raw_points": 9,
             "minutes": 90,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               9,
@@ -91485,7 +91485,7 @@
             "multiplier": 0,
             "raw_points": 11,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               9,
@@ -91625,7 +91625,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 68,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -91694,7 +91694,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               10,
@@ -91786,7 +91786,7 @@
             "multiplier": 2,
             "raw_points": 11,
             "minutes": 85,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               2,
@@ -91832,7 +91832,7 @@
             "multiplier": 0,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6,
@@ -91972,7 +91972,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -92041,7 +92041,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               10,
@@ -92133,7 +92133,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 72,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               13,
@@ -92179,7 +92179,7 @@
             "multiplier": 0,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               2,
@@ -92296,7 +92296,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 45,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -92457,7 +92457,7 @@
             "multiplier": 1,
             "raw_points": 10,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               3,
@@ -92503,7 +92503,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 82,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               9,
@@ -92526,7 +92526,7 @@
             "multiplier": 0,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               11,
@@ -92735,7 +92735,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 28,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               3,
@@ -92827,7 +92827,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 73,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               11,
@@ -92873,7 +92873,7 @@
             "multiplier": 0,
             "raw_points": 10,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               6,
@@ -92919,7 +92919,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -92990,7 +92990,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 60,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -93151,7 +93151,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 75,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               8,
@@ -93197,7 +93197,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 59,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               2,
@@ -93220,7 +93220,7 @@
             "multiplier": 0,
             "raw_points": 9,
             "minutes": 90,
-            "owned_pct": 26.7,
+            "owned_pct": 26.8,
             "form": 5.8,
             "recent_form": [
               2,
@@ -93604,7 +93604,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 60,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -93673,7 +93673,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 75,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               8,
@@ -93965,7 +93965,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 80,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [],
             "gw": 1,
@@ -93989,8 +93989,8 @@
             "recent_form": [],
             "gw": 1,
             "owner_manager_id": 18,
-            "status": "d",
-            "news": "Unspecified injury - 50% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 15,
@@ -94237,7 +94237,7 @@
             "multiplier": 1,
             "raw_points": 11,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9
@@ -94556,7 +94556,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 66,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9,
@@ -94890,7 +94890,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9,
@@ -95237,7 +95237,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               11,
@@ -95607,7 +95607,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 81,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               2,
@@ -95931,7 +95931,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -96278,7 +96278,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 22,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -96347,7 +96347,7 @@
             "multiplier": 1,
             "raw_points": 10,
             "minutes": 86,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               2,
@@ -96625,7 +96625,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9,
@@ -96694,7 +96694,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               1,
@@ -96972,7 +96972,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 68,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -97041,7 +97041,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               10,
@@ -97319,7 +97319,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -97388,7 +97388,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               10,
@@ -97666,7 +97666,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 45,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -97758,7 +97758,7 @@
             "multiplier": 1,
             "raw_points": 10,
             "minutes": 90,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               3,
@@ -98059,7 +98059,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 28,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               3,
@@ -98243,7 +98243,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               6,
@@ -98360,7 +98360,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 60,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               1,
@@ -98429,7 +98429,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 75,
-            "owned_pct": 37.9,
+            "owned_pct": 37.8,
             "form": 5.2,
             "recent_form": [
               8,
@@ -99213,7 +99213,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 59,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               2,
@@ -99352,7 +99352,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 80,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [],
             "gw": 1,
@@ -99395,8 +99395,8 @@
             "recent_form": [],
             "gw": 1,
             "owner_manager_id": 5,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 427,
@@ -99641,7 +99641,7 @@
             "multiplier": 1,
             "raw_points": 11,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9
@@ -99690,8 +99690,8 @@
             ],
             "gw": 2,
             "owner_manager_id": 5,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 427,
@@ -99959,7 +99959,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 66,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9,
@@ -100011,8 +100011,8 @@
             ],
             "gw": 3,
             "owner_manager_id": 5,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 427,
@@ -100292,7 +100292,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 41.8,
+            "owned_pct": 41.7,
             "form": 0.8,
             "recent_form": [
               9,
@@ -100577,8 +100577,8 @@
             ],
             "gw": 4,
             "owner_manager_id": 5,
-            "status": "d",
-            "news": "Unspecified injury - 75% chance of playing"
+            "status": "a",
+            "news": ""
           },
           {
             "player_id": 469,
@@ -101586,7 +101586,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               1,
@@ -101818,7 +101818,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 45,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               8,
@@ -102165,7 +102165,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 35,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               10,
@@ -102466,7 +102466,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 90,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               0,
@@ -102581,7 +102581,7 @@
             "multiplier": 1,
             "raw_points": 11,
             "minutes": 85,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               2,
@@ -102813,7 +102813,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 20,
-            "owned_pct": 21.4,
+            "owned_pct": 21.3,
             "form": 0.5,
             "recent_form": [
               0,
@@ -102928,7 +102928,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 72,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               13,
@@ -103275,7 +103275,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 82,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               9,
@@ -103622,7 +103622,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 73,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               11,
@@ -103969,7 +103969,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 59,
-            "owned_pct": 33.2,
+            "owned_pct": 33.1,
             "form": 1.8,
             "recent_form": [
               2,
@@ -120297,46 +120297,22 @@
   },
   "price_movers": {
     "available": true,
-    "latest_date": "2026-12-08",
-    "previous_date": "2026-12-07",
+    "latest_date": "2026-12-09",
+    "previous_date": "2026-12-08",
     "risers": [
       {
-        "name": "Gibbs-White",
-        "club": "NFO",
+        "name": "Lewis-Potter",
+        "club": "BRE",
         "delta_tenths": 1,
-        "price_tenths": 80
+        "price_tenths": 56
       }
     ],
     "fallers": [
       {
-        "name": "Gonzalo",
-        "club": "FUL",
+        "name": "Mings",
+        "club": "AVL",
         "delta_tenths": -1,
-        "price_tenths": 56
-      },
-      {
-        "name": "Robinson",
-        "club": "FUL",
-        "delta_tenths": -1,
-        "price_tenths": 43
-      },
-      {
-        "name": "Torp",
-        "club": "COV",
-        "delta_tenths": -1,
-        "price_tenths": 52
-      },
-      {
-        "name": "Amenda",
-        "club": "COV",
-        "delta_tenths": -1,
-        "price_tenths": 38
-      },
-      {
-        "name": "Hinshelwood",
-        "club": "BHA",
-        "delta_tenths": -1,
-        "price_tenths": 58
+        "price_tenths": 44
       }
     ]
   },
