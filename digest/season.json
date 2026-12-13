@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:58:13.486721+00:00",
+  "generated_at": "2026-12-13T01:56:59.711807+00:00",
   "league": {
     "name": "Almost all Americans",
     "id": 683383,
@@ -516,7 +516,7 @@
         "losses": 11,
         "league_points": 12,
         "is_owner": false,
-        "gw_live_points": 35,
+        "gw_live_points": 37,
         "projected_rank": 17,
         "rank_change": 1
       },
@@ -548,10 +548,10 @@
             "l": 4
           },
           "score": 17,
-          "projected_total": 53.8,
+          "projected_total": 53.9,
           "yet_to_play": 7,
           "played": 4,
-          "win_pct": 44.4
+          "win_pct": 46.0
         },
         "b": {
           "name": "Joe Gannitello",
@@ -562,10 +562,10 @@
             "l": 4
           },
           "score": 24,
-          "projected_total": 56.0,
+          "projected_total": 55.5,
           "yet_to_play": 7,
           "played": 4,
-          "win_pct": 55.6
+          "win_pct": 54.0
         },
         "live": true,
         "winner": "b",
@@ -581,10 +581,10 @@
             "l": 3
           },
           "score": 24,
-          "projected_total": 63.4,
+          "projected_total": 63.8,
           "yet_to_play": 8,
           "played": 3,
-          "win_pct": 68.7
+          "win_pct": 70.7
         },
         "b": {
           "name": "Andrew Romani",
@@ -598,7 +598,7 @@
           "projected_total": 55.1,
           "yet_to_play": 7,
           "played": 4,
-          "win_pct": 31.3
+          "win_pct": 29.3
         },
         "live": true,
         "winner": "a",
@@ -614,10 +614,10 @@
             "l": 6
           },
           "score": 31,
-          "projected_total": 50.3,
+          "projected_total": 49.6,
           "yet_to_play": 5,
           "played": 6,
-          "win_pct": 6.1
+          "win_pct": 5.9
         },
         "b": {
           "name": "Brady Baxter",
@@ -628,10 +628,10 @@
             "l": 6
           },
           "score": 42,
-          "projected_total": 68.8,
+          "projected_total": 69.0,
           "yet_to_play": 6,
           "played": 5,
-          "win_pct": 93.9
+          "win_pct": 94.1
         },
         "live": true,
         "winner": "b",
@@ -647,10 +647,10 @@
             "l": 4
           },
           "score": 37,
-          "projected_total": 65.8,
+          "projected_total": 66.3,
           "yet_to_play": 6,
           "played": 5,
-          "win_pct": 96.0
+          "win_pct": 96.2
         },
         "b": {
           "name": "Isaac Sotelo",
@@ -661,10 +661,10 @@
             "l": 9
           },
           "score": 30,
-          "projected_total": 45.4,
+          "projected_total": 45.3,
           "yet_to_play": 5,
           "played": 6,
-          "win_pct": 4.0
+          "win_pct": 3.8
         },
         "live": true,
         "winner": "a",
@@ -680,10 +680,10 @@
             "l": 4
           },
           "score": 29,
-          "projected_total": 69.0,
+          "projected_total": 69.3,
           "yet_to_play": 8,
           "played": 3,
-          "win_pct": 75.1
+          "win_pct": 76.2
         },
         "b": {
           "name": "Chris Miller",
@@ -694,10 +694,10 @@
             "l": 7
           },
           "score": 20,
-          "projected_total": 57.6,
+          "projected_total": 57.5,
           "yet_to_play": 7,
           "played": 4,
-          "win_pct": 24.9
+          "win_pct": 23.8
         },
         "live": true,
         "winner": "a",
@@ -713,10 +713,10 @@
             "l": 6
           },
           "score": 27,
-          "projected_total": 62.6,
+          "projected_total": 62.4,
           "yet_to_play": 7,
           "played": 4,
-          "win_pct": 54.9
+          "win_pct": 55.4
         },
         "b": {
           "name": "Iain Abshier",
@@ -727,10 +727,10 @@
             "l": 9
           },
           "score": 19,
-          "projected_total": 60.9,
+          "projected_total": 60.4,
           "yet_to_play": 8,
           "played": 3,
-          "win_pct": 45.1
+          "win_pct": 44.6
         },
         "live": true,
         "winner": "a",
@@ -746,10 +746,10 @@
             "l": 10
           },
           "score": 35,
-          "projected_total": 58.2,
+          "projected_total": 58.4,
           "yet_to_play": 6,
           "played": 5,
-          "win_pct": 55.6
+          "win_pct": 58.7
         },
         "b": {
           "name": "Kirk Baxter",
@@ -760,10 +760,10 @@
             "l": 11
           },
           "score": 30,
-          "projected_total": 56.3,
+          "projected_total": 55.8,
           "yet_to_play": 6,
           "played": 5,
-          "win_pct": 44.4
+          "win_pct": 41.3
         },
         "live": true,
         "winner": "a",
@@ -779,10 +779,10 @@
             "l": 9
           },
           "score": 31,
-          "projected_total": 42.7,
+          "projected_total": 42.8,
           "yet_to_play": 5,
           "played": 6,
-          "win_pct": 17.8
+          "win_pct": 12.8
         },
         "b": {
           "name": "Harry Daskalopoulos",
@@ -792,11 +792,11 @@
             "d": 0,
             "l": 11
           },
-          "score": 35,
-          "projected_total": 53.1,
+          "score": 37,
+          "projected_total": 55.3,
           "yet_to_play": 5,
           "played": 6,
-          "win_pct": 82.2
+          "win_pct": 87.2
         },
         "live": true,
         "winner": "b",
@@ -815,7 +815,7 @@
           "projected_total": 62.1,
           "yet_to_play": 6,
           "played": 5,
-          "win_pct": 64.0
+          "win_pct": 64.2
         },
         "b": {
           "name": "Reggie Mazz",
@@ -826,10 +826,10 @@
             "l": 9
           },
           "score": 22,
-          "projected_total": 56.9,
+          "projected_total": 57.1,
           "yet_to_play": 7,
           "played": 4,
-          "win_pct": 36.0
+          "win_pct": 35.8
         },
         "live": true,
         "winner": "a",
@@ -2071,7 +2071,7 @@
           "multiplier": 1,
           "raw_points": 0,
           "minutes": 0,
-          "owned_pct": 40.7,
+          "owned_pct": 40.6,
           "form": 0.6,
           "recent_form": [
             0,
@@ -2432,7 +2432,7 @@
           "multiplier": 1,
           "raw_points": 2,
           "minutes": 90,
-          "owned_pct": 14.7,
+          "owned_pct": 14.6,
           "form": 2.6,
           "recent_form": [],
           "gw": 1,
@@ -2704,7 +2704,7 @@
           "multiplier": 1,
           "raw_points": 1,
           "minutes": 90,
-          "owned_pct": 14.7,
+          "owned_pct": 14.6,
           "form": 2.6,
           "recent_form": [
             2
@@ -3023,7 +3023,7 @@
           "multiplier": 1,
           "raw_points": 6,
           "minutes": 90,
-          "owned_pct": 14.7,
+          "owned_pct": 14.6,
           "form": 2.6,
           "recent_form": [
             2,
@@ -3334,7 +3334,7 @@
           "multiplier": 1,
           "raw_points": 8,
           "minutes": 90,
-          "owned_pct": 14.7,
+          "owned_pct": 14.6,
           "form": 2.6,
           "recent_form": [
             2,
@@ -3681,7 +3681,7 @@
           "multiplier": 1,
           "raw_points": 8,
           "minutes": 90,
-          "owned_pct": 14.7,
+          "owned_pct": 14.6,
           "form": 2.6,
           "recent_form": [
             1,
@@ -4028,7 +4028,7 @@
           "multiplier": 1,
           "raw_points": 0,
           "minutes": 90,
-          "owned_pct": 14.7,
+          "owned_pct": 14.6,
           "form": 2.6,
           "recent_form": [
             6,
@@ -4421,7 +4421,7 @@
           "multiplier": 1,
           "raw_points": 6,
           "minutes": 90,
-          "owned_pct": 40.7,
+          "owned_pct": 40.6,
           "form": 0.6,
           "recent_form": [
             6,
@@ -4674,7 +4674,7 @@
           "multiplier": 0,
           "raw_points": 10,
           "minutes": 78,
-          "owned_pct": 36.5,
+          "owned_pct": 36.6,
           "form": 4.2,
           "recent_form": [
             8,
@@ -4745,7 +4745,7 @@
           "multiplier": 1,
           "raw_points": 1,
           "minutes": 22,
-          "owned_pct": 40.7,
+          "owned_pct": 40.6,
           "form": 0.6,
           "recent_form": [
             1,
@@ -4883,7 +4883,7 @@
           "multiplier": 1,
           "raw_points": 10,
           "minutes": 86,
-          "owned_pct": 36.5,
+          "owned_pct": 36.6,
           "form": 4.2,
           "recent_form": [
             2,
@@ -5115,7 +5115,7 @@
           "multiplier": 1,
           "raw_points": 6,
           "minutes": 90,
-          "owned_pct": 40.7,
+          "owned_pct": 40.6,
           "form": 0.6,
           "recent_form": [
             9,
@@ -5184,7 +5184,7 @@
           "multiplier": 1,
           "raw_points": 3,
           "minutes": 90,
-          "owned_pct": 36.5,
+          "owned_pct": 36.6,
           "form": 4.2,
           "recent_form": [
             1,
@@ -5439,7 +5439,7 @@
           "multiplier": 1,
           "raw_points": 6,
           "minutes": 68,
-          "owned_pct": 40.7,
+          "owned_pct": 40.6,
           "form": 0.6,
           "recent_form": [
             6,
@@ -5531,7 +5531,7 @@
           "multiplier": 1,
           "raw_points": 3,
           "minutes": 90,
-          "owned_pct": 36.5,
+          "owned_pct": 36.6,
           "form": 4.2,
           "recent_form": [
             10,
@@ -5786,7 +5786,7 @@
           "multiplier": 1,
           "raw_points": 1,
           "minutes": 90,
-          "owned_pct": 40.7,
+          "owned_pct": 40.6,
           "form": 0.6,
           "recent_form": [
             1,
@@ -5878,7 +5878,7 @@
           "multiplier": 1,
           "raw_points": 8,
           "minutes": 90,
-          "owned_pct": 36.5,
+          "owned_pct": 36.6,
           "form": 4.2,
           "recent_form": [
             10,
@@ -6133,7 +6133,7 @@
           "multiplier": 1,
           "raw_points": 0,
           "minutes": 45,
-          "owned_pct": 40.7,
+          "owned_pct": 40.6,
           "form": 0.6,
           "recent_form": [
             6,
@@ -6710,7 +6710,7 @@
           "multiplier": 1,
           "raw_points": 0,
           "minutes": 0,
-          "owned_pct": 40.7,
+          "owned_pct": 40.6,
           "form": 0.6,
           "recent_form": [
             6,
@@ -6827,7 +6827,7 @@
           "multiplier": 1,
           "raw_points": 2,
           "minutes": 60,
-          "owned_pct": 40.7,
+          "owned_pct": 40.6,
           "form": 0.6,
           "recent_form": [
             1,
@@ -7174,7 +7174,7 @@
           "multiplier": 1,
           "raw_points": 0,
           "minutes": 0,
-          "owned_pct": 40.7,
+          "owned_pct": 40.6,
           "form": 0.6,
           "recent_form": [
             0,
@@ -8202,7 +8202,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               0,
@@ -8409,7 +8409,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -8749,7 +8749,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 80,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [],
             "gw": 1,
@@ -8833,7 +8833,7 @@
             "multiplier": 1,
             "raw_points": 11,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9
@@ -9153,7 +9153,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 66,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9,
@@ -9488,7 +9488,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9,
@@ -9835,7 +9835,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               11,
@@ -10182,7 +10182,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 81,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               2,
@@ -10529,7 +10529,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -10876,7 +10876,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 22,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               1,
@@ -11200,7 +11200,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9,
@@ -11547,7 +11547,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 68,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -11685,7 +11685,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -11894,7 +11894,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               1,
@@ -12032,7 +12032,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -12333,7 +12333,7 @@
             "multiplier": 1,
             "raw_points": 10,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               3,
@@ -12494,7 +12494,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 45,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -12680,7 +12680,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 28,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               3,
@@ -12818,7 +12818,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -13027,7 +13027,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 75,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               8,
@@ -13188,7 +13188,7 @@
             "multiplier": 0,
             "raw_points": 2,
             "minutes": 60,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               1,
@@ -13305,7 +13305,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               0,
@@ -13512,7 +13512,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -14121,7 +14121,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -14371,7 +14371,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 80,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [],
             "gw": 1,
@@ -14662,7 +14662,7 @@
             "multiplier": 1,
             "raw_points": 11,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9
@@ -14981,7 +14981,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 66,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9,
@@ -15315,7 +15315,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9,
@@ -15662,7 +15662,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               11,
@@ -16009,7 +16009,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 81,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               2,
@@ -16356,7 +16356,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -16703,7 +16703,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 22,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               1,
@@ -16841,7 +16841,7 @@
             "multiplier": 1,
             "raw_points": 10,
             "minutes": 86,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               2,
@@ -17050,7 +17050,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9,
@@ -17188,7 +17188,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               1,
@@ -17443,7 +17443,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 68,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -17535,7 +17535,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -17767,7 +17767,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               1,
@@ -17859,7 +17859,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -18114,7 +18114,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 45,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -18206,7 +18206,7 @@
             "multiplier": 1,
             "raw_points": 10,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               3,
@@ -18576,7 +18576,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 28,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               3,
@@ -18877,7 +18877,7 @@
             "multiplier": 2,
             "raw_points": 2,
             "minutes": 75,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               8,
@@ -19224,7 +19224,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -19800,7 +19800,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               0,
@@ -20138,7 +20138,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 80,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [],
             "gw": 1,
@@ -20431,7 +20431,7 @@
             "multiplier": 1,
             "raw_points": 11,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9
@@ -20751,7 +20751,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 66,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9,
@@ -21086,7 +21086,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9,
@@ -21433,7 +21433,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               11,
@@ -21780,7 +21780,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 81,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               2,
@@ -22127,7 +22127,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -22474,7 +22474,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 22,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               1,
@@ -22821,7 +22821,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9,
@@ -23168,7 +23168,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 68,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -23515,7 +23515,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               1,
@@ -23862,7 +23862,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 45,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -24416,7 +24416,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -24556,7 +24556,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 60,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               1,
@@ -24903,7 +24903,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               0,
@@ -25436,7 +25436,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               0,
@@ -25505,7 +25505,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -25782,7 +25782,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 80,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [],
             "gw": 1,
@@ -26071,7 +26071,7 @@
             "multiplier": 1,
             "raw_points": 11,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9
@@ -26389,7 +26389,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 66,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9,
@@ -26722,7 +26722,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9,
@@ -27069,7 +27069,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               11,
@@ -27416,7 +27416,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 81,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               2,
@@ -27763,7 +27763,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -28110,7 +28110,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 22,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               1,
@@ -28457,7 +28457,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9,
@@ -28526,7 +28526,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               1,
@@ -28804,7 +28804,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 68,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -28873,7 +28873,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -29151,7 +29151,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               1,
@@ -29220,7 +29220,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -29498,7 +29498,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 45,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -29590,7 +29590,7 @@
             "multiplier": 1,
             "raw_points": 10,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               3,
@@ -29914,7 +29914,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 28,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               3,
@@ -30121,7 +30121,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -30192,7 +30192,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 60,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               1,
@@ -30261,7 +30261,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 75,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               8,
@@ -30539,7 +30539,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               0,
@@ -30608,7 +30608,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -31243,7 +31243,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               0,
@@ -31604,7 +31604,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 14.7,
+            "owned_pct": 14.6,
             "form": 2.6,
             "recent_form": [],
             "gw": 1,
@@ -31876,7 +31876,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 14.7,
+            "owned_pct": 14.6,
             "form": 2.6,
             "recent_form": [
               2
@@ -32195,7 +32195,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 14.7,
+            "owned_pct": 14.6,
             "form": 2.6,
             "recent_form": [
               2,
@@ -32506,7 +32506,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 14.7,
+            "owned_pct": 14.6,
             "form": 2.6,
             "recent_form": [
               2,
@@ -32853,7 +32853,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 14.7,
+            "owned_pct": 14.6,
             "form": 2.6,
             "recent_form": [
               1,
@@ -33200,7 +33200,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 90,
-            "owned_pct": 14.7,
+            "owned_pct": 14.6,
             "form": 2.6,
             "recent_form": [
               6,
@@ -33593,7 +33593,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -33846,7 +33846,7 @@
             "multiplier": 0,
             "raw_points": 10,
             "minutes": 78,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               8,
@@ -33917,7 +33917,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 22,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               1,
@@ -34055,7 +34055,7 @@
             "multiplier": 1,
             "raw_points": 10,
             "minutes": 86,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               2,
@@ -34287,7 +34287,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9,
@@ -34356,7 +34356,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               1,
@@ -34611,7 +34611,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 68,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -34703,7 +34703,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -34958,7 +34958,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               1,
@@ -35050,7 +35050,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -35305,7 +35305,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 45,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -35882,7 +35882,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -35999,7 +35999,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 60,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               1,
@@ -36346,7 +36346,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               0,
@@ -37025,7 +37025,7 @@
           "net_points": 20,
           "gross_points": 20,
           "hit_cost": 0,
-          "bench_points": 9,
+          "bench_points": 8,
           "chip": null,
           "rank": null,
           "captain_efficiency_pct": null,
@@ -37070,7 +37070,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               0,
@@ -37208,7 +37208,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -37321,10 +37321,10 @@
             "is_starter": false,
             "armband": "",
             "multiplier": 0,
-            "raw_points": 10,
+            "raw_points": 9,
             "minutes": 90,
             "owned_pct": 4.0,
-            "form": 6.2,
+            "form": 6.0,
             "recent_form": [
               9,
               4,
@@ -37416,7 +37416,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 80,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [],
             "gw": 1,
@@ -37705,7 +37705,7 @@
             "multiplier": 1,
             "raw_points": 11,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9
@@ -38023,7 +38023,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 66,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9,
@@ -38356,7 +38356,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9,
@@ -38703,7 +38703,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               11,
@@ -39050,7 +39050,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 81,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               2,
@@ -39397,7 +39397,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -39744,7 +39744,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 22,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               1,
@@ -39837,7 +39837,7 @@
             "raw_points": 3,
             "minutes": 87,
             "owned_pct": 4.0,
-            "form": 6.2,
+            "form": 6.0,
             "recent_form": [
               2,
               5,
@@ -40091,7 +40091,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9,
@@ -40161,7 +40161,7 @@
             "raw_points": 3,
             "minutes": 86,
             "owned_pct": 4.0,
-            "form": 6.2,
+            "form": 6.0,
             "recent_form": [
               5,
               15,
@@ -40438,7 +40438,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 68,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -40508,7 +40508,7 @@
             "raw_points": 1,
             "minutes": 61,
             "owned_pct": 4.0,
-            "form": 6.2,
+            "form": 6.0,
             "recent_form": [
               15,
               3,
@@ -40599,7 +40599,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -40785,7 +40785,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               1,
@@ -40855,7 +40855,7 @@
             "raw_points": 1,
             "minutes": 26,
             "owned_pct": 4.0,
-            "form": 6.2,
+            "form": 6.0,
             "recent_form": [
               3,
               3,
@@ -40946,7 +40946,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -41132,7 +41132,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 45,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -41202,7 +41202,7 @@
             "raw_points": 9,
             "minutes": 90,
             "owned_pct": 4.0,
-            "form": 6.2,
+            "form": 6.0,
             "recent_form": [
               3,
               1,
@@ -41293,7 +41293,7 @@
             "multiplier": 1,
             "raw_points": 10,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               3,
@@ -41617,7 +41617,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 28,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               3,
@@ -41733,7 +41733,7 @@
             "raw_points": 4,
             "minutes": 90,
             "owned_pct": 4.0,
-            "form": 6.2,
+            "form": 6.0,
             "recent_form": [
               1,
               1,
@@ -41755,7 +41755,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -41826,7 +41826,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 60,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               1,
@@ -41964,7 +41964,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 75,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               8,
@@ -41988,7 +41988,7 @@
             "raw_points": 7,
             "minutes": 82,
             "owned_pct": 4.0,
-            "form": 6.2,
+            "form": 6.0,
             "recent_form": [
               1,
               9,
@@ -42173,7 +42173,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               0,
@@ -42311,7 +42311,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -42424,10 +42424,10 @@
             "is_starter": false,
             "armband": "",
             "multiplier": 0,
-            "raw_points": 10,
+            "raw_points": 9,
             "minutes": 90,
             "owned_pct": 4.0,
-            "form": 6.2,
+            "form": 6.0,
             "recent_form": [
               9,
               4,
@@ -48564,7 +48564,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               0,
@@ -48817,7 +48817,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 29,
-            "owned_pct": 7.9,
+            "owned_pct": 7.8,
             "form": 2.0,
             "recent_form": [
               6,
@@ -48864,7 +48864,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 80,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [],
             "gw": 1,
@@ -49153,7 +49153,7 @@
             "multiplier": 1,
             "raw_points": 11,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9
@@ -49471,7 +49471,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 66,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9,
@@ -49804,7 +49804,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9,
@@ -50151,7 +50151,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               11,
@@ -50498,7 +50498,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 81,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               2,
@@ -50613,7 +50613,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 51,
-            "owned_pct": 7.9,
+            "owned_pct": 7.8,
             "form": 2.0,
             "recent_form": [
               2,
@@ -50845,7 +50845,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -51144,7 +51144,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 45,
-            "owned_pct": 7.9,
+            "owned_pct": 7.8,
             "form": 2.0,
             "recent_form": [
               15,
@@ -51192,7 +51192,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 22,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               1,
@@ -51330,7 +51330,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 61,
-            "owned_pct": 7.9,
+            "owned_pct": 7.8,
             "form": 2.0,
             "recent_form": [
               9,
@@ -51631,7 +51631,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 83,
-            "owned_pct": 7.9,
+            "owned_pct": 7.8,
             "form": 2.0,
             "recent_form": [
               1,
@@ -51792,7 +51792,7 @@
             "multiplier": 0,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9,
@@ -51932,7 +51932,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 68,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -51978,7 +51978,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 7.9,
+            "owned_pct": 7.8,
             "form": 2.0,
             "recent_form": [
               0,
@@ -52279,7 +52279,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               1,
@@ -52532,7 +52532,7 @@
             "multiplier": 0,
             "raw_points": 1,
             "minutes": 24,
-            "owned_pct": 7.9,
+            "owned_pct": 7.8,
             "form": 2.0,
             "recent_form": [
               2,
@@ -52833,7 +52833,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 45,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -52879,7 +52879,7 @@
             "multiplier": 0,
             "raw_points": 6,
             "minutes": 37,
-            "owned_pct": 7.9,
+            "owned_pct": 7.8,
             "form": 2.0,
             "recent_form": [
               3,
@@ -53180,7 +53180,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -53226,7 +53226,7 @@
             "multiplier": 0,
             "raw_points": 2,
             "minutes": 90,
-            "owned_pct": 7.9,
+            "owned_pct": 7.8,
             "form": 2.0,
             "recent_form": [
               1,
@@ -53320,7 +53320,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 60,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               1,
@@ -53573,7 +53573,7 @@
             "multiplier": 0,
             "raw_points": 1,
             "minutes": 23,
-            "owned_pct": 7.9,
+            "owned_pct": 7.8,
             "form": 2.0,
             "recent_form": [
               1,
@@ -53667,7 +53667,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               0,
@@ -53920,7 +53920,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 29,
-            "owned_pct": 7.9,
+            "owned_pct": 7.8,
             "form": 2.0,
             "recent_form": [
               6,
@@ -54283,7 +54283,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               0,
@@ -55893,7 +55893,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               11,
@@ -56240,7 +56240,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 81,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               2,
@@ -56587,7 +56587,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -56934,7 +56934,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 22,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               1,
@@ -57534,7 +57534,7 @@
             "multiplier": 0,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9,
@@ -57628,7 +57628,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 68,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -57975,7 +57975,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               1,
@@ -58345,7 +58345,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 45,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -58922,7 +58922,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -59039,7 +59039,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 60,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               1,
@@ -59386,7 +59386,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               0,
@@ -65804,7 +65804,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -68848,7 +68848,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               1,
@@ -69195,7 +69195,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -69542,7 +69542,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -69866,7 +69866,7 @@
             "multiplier": 1,
             "raw_points": 10,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               3,
@@ -70213,7 +70213,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 28,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               3,
@@ -70560,7 +70560,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 75,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               8,
@@ -70907,7 +70907,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -71552,7 +71552,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -71779,7 +71779,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 80,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [],
             "gw": 1,
@@ -72070,7 +72070,7 @@
             "multiplier": 1,
             "raw_points": 11,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9
@@ -72389,7 +72389,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 66,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9,
@@ -72723,7 +72723,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9,
@@ -73070,7 +73070,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               11,
@@ -73417,7 +73417,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 81,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               2,
@@ -73764,7 +73764,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -74088,7 +74088,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 22,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               1,
@@ -74573,7 +74573,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               1,
@@ -74920,7 +74920,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -75267,7 +75267,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -75614,7 +75614,7 @@
             "multiplier": 1,
             "raw_points": 10,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               3,
@@ -75961,7 +75961,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 28,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               3,
@@ -76308,7 +76308,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 75,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               8,
@@ -76655,7 +76655,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -77174,8 +77174,8 @@
         },
         {
           "gw": 15,
-          "net_points": 35,
-          "gross_points": 35,
+          "net_points": 37,
+          "gross_points": 37,
           "hit_cost": 0,
           "bench_points": 0,
           "chip": null,
@@ -77289,10 +77289,10 @@
             "is_starter": true,
             "armband": "",
             "multiplier": 1,
-            "raw_points": 6,
+            "raw_points": 8,
             "minutes": 90,
             "owned_pct": 3.4,
-            "form": 4.4,
+            "form": 4.8,
             "recent_form": [
               2,
               3,
@@ -77664,7 +77664,7 @@
             "raw_points": 2,
             "minutes": 62,
             "owned_pct": 3.4,
-            "form": 4.4,
+            "form": 4.8,
             "recent_form": [],
             "gw": 1,
             "owner_manager_id": 17,
@@ -77984,7 +77984,7 @@
             "raw_points": 3,
             "minutes": 81,
             "owned_pct": 3.4,
-            "form": 4.4,
+            "form": 4.8,
             "recent_form": [
               2
             ],
@@ -78308,7 +78308,7 @@
             "raw_points": 3,
             "minutes": 90,
             "owned_pct": 3.4,
-            "form": 4.4,
+            "form": 4.8,
             "recent_form": [
               2,
               3
@@ -78647,7 +78647,7 @@
             "raw_points": 5,
             "minutes": 90,
             "owned_pct": 3.4,
-            "form": 4.4,
+            "form": 4.8,
             "recent_form": [
               2,
               3,
@@ -79132,7 +79132,7 @@
             "raw_points": 2,
             "minutes": 90,
             "owned_pct": 3.4,
-            "form": 4.4,
+            "form": 4.8,
             "recent_form": [
               3,
               3,
@@ -79364,7 +79364,7 @@
             "raw_points": 6,
             "minutes": 90,
             "owned_pct": 3.4,
-            "form": 4.4,
+            "form": 4.8,
             "recent_form": [
               3,
               5,
@@ -79826,7 +79826,7 @@
             "raw_points": 1,
             "minutes": 13,
             "owned_pct": 3.4,
-            "form": 4.4,
+            "form": 4.8,
             "recent_form": [
               5,
               2,
@@ -80035,7 +80035,7 @@
             "raw_points": 1,
             "minutes": 90,
             "owned_pct": 3.4,
-            "form": 4.4,
+            "form": 4.8,
             "recent_form": [
               2,
               6,
@@ -80382,7 +80382,7 @@
             "raw_points": 4,
             "minutes": 90,
             "owned_pct": 3.4,
-            "form": 4.4,
+            "form": 4.8,
             "recent_form": [
               6,
               1,
@@ -80706,7 +80706,7 @@
             "raw_points": 2,
             "minutes": 90,
             "owned_pct": 3.4,
-            "form": 4.4,
+            "form": 4.8,
             "recent_form": [
               1,
               1,
@@ -81076,7 +81076,7 @@
             "raw_points": 10,
             "minutes": 90,
             "owned_pct": 3.4,
-            "form": 4.4,
+            "form": 4.8,
             "recent_form": [
               1,
               4,
@@ -81400,7 +81400,7 @@
             "raw_points": 2,
             "minutes": 90,
             "owned_pct": 3.4,
-            "form": 4.4,
+            "form": 4.8,
             "recent_form": [
               4,
               2,
@@ -81747,7 +81747,7 @@
             "raw_points": 3,
             "minutes": 74,
             "owned_pct": 3.4,
-            "form": 4.4,
+            "form": 4.8,
             "recent_form": [
               2,
               10,
@@ -82094,7 +82094,7 @@
             "raw_points": 1,
             "minutes": 90,
             "owned_pct": 3.4,
-            "form": 4.4,
+            "form": 4.8,
             "recent_form": [
               10,
               2,
@@ -82392,10 +82392,10 @@
             "is_starter": true,
             "armband": "",
             "multiplier": 1,
-            "raw_points": 6,
+            "raw_points": 8,
             "minutes": 90,
             "owned_pct": 3.4,
-            "form": 4.4,
+            "form": 4.8,
             "recent_form": [
               2,
               3,
@@ -83113,7 +83113,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -83336,7 +83336,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 80,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [],
             "gw": 1,
@@ -83629,7 +83629,7 @@
             "multiplier": 1,
             "raw_points": 11,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9
@@ -83927,7 +83927,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 66,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9,
@@ -84261,7 +84261,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9,
@@ -84608,7 +84608,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               11,
@@ -84978,7 +84978,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 81,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               2,
@@ -85279,7 +85279,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -85649,7 +85649,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 22,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               1,
@@ -85902,7 +85902,7 @@
             "multiplier": 0,
             "raw_points": 10,
             "minutes": 86,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               2,
@@ -86134,7 +86134,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               1,
@@ -86272,7 +86272,7 @@
             "multiplier": 0,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9,
@@ -86343,7 +86343,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 68,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -86481,7 +86481,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -86690,7 +86690,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               1,
@@ -86828,7 +86828,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -87152,7 +87152,7 @@
             "multiplier": 1,
             "raw_points": 10,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               3,
@@ -87522,7 +87522,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 28,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               3,
@@ -87846,7 +87846,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 75,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               8,
@@ -88216,7 +88216,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -90401,7 +90401,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 90,
-            "owned_pct": 7.9,
+            "owned_pct": 7.8,
             "form": 2.0,
             "recent_form": [
               10,
@@ -90748,7 +90748,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 51,
-            "owned_pct": 7.9,
+            "owned_pct": 7.8,
             "form": 2.0,
             "recent_form": [
               2,
@@ -91118,7 +91118,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 45,
-            "owned_pct": 7.9,
+            "owned_pct": 7.8,
             "form": 2.0,
             "recent_form": [
               15,
@@ -91465,7 +91465,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 61,
-            "owned_pct": 7.9,
+            "owned_pct": 7.8,
             "form": 2.0,
             "recent_form": [
               9,
@@ -91835,7 +91835,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 83,
-            "owned_pct": 7.9,
+            "owned_pct": 7.8,
             "form": 2.0,
             "recent_form": [
               1,
@@ -94400,7 +94400,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               0,
@@ -94653,7 +94653,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -94765,7 +94765,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 80,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [],
             "gw": 1,
@@ -95056,7 +95056,7 @@
             "multiplier": 1,
             "raw_points": 11,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9
@@ -95353,7 +95353,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 66,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9,
@@ -95686,7 +95686,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9,
@@ -96056,7 +96056,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               11,
@@ -96403,7 +96403,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 81,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               2,
@@ -96727,7 +96727,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -97097,7 +97097,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 22,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               1,
@@ -97444,7 +97444,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9,
@@ -97513,7 +97513,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               1,
@@ -97791,7 +97791,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 68,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -97860,7 +97860,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -98138,7 +98138,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               1,
@@ -98207,7 +98207,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -98462,7 +98462,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 45,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -98623,7 +98623,7 @@
             "multiplier": 1,
             "raw_points": 10,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               3,
@@ -98901,7 +98901,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 28,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               3,
@@ -99085,7 +99085,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -99156,7 +99156,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 60,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               1,
@@ -99317,7 +99317,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 75,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               8,
@@ -99503,7 +99503,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               0,
@@ -99756,7 +99756,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -100159,7 +100159,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               0,
@@ -100205,7 +100205,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -100520,7 +100520,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 80,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [],
             "gw": 1,
@@ -100792,7 +100792,7 @@
             "multiplier": 1,
             "raw_points": 11,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9
@@ -101111,7 +101111,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 66,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9,
@@ -101445,7 +101445,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9,
@@ -101792,7 +101792,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               11,
@@ -102162,7 +102162,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 81,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               2,
@@ -102486,7 +102486,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -102556,7 +102556,7 @@
             "raw_points": 6,
             "minutes": 76,
             "owned_pct": 3.1,
-            "form": 3.4,
+            "form": 3.2,
             "recent_form": [
               0,
               1,
@@ -102833,7 +102833,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 22,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               1,
@@ -102902,7 +102902,7 @@
             "multiplier": 1,
             "raw_points": 10,
             "minutes": 86,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               2,
@@ -102972,7 +102972,7 @@
             "raw_points": 2,
             "minutes": 90,
             "owned_pct": 3.1,
-            "form": 3.4,
+            "form": 3.2,
             "recent_form": [
               1,
               12,
@@ -103180,7 +103180,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9,
@@ -103249,7 +103249,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               1,
@@ -103319,7 +103319,7 @@
             "raw_points": 2,
             "minutes": 90,
             "owned_pct": 3.1,
-            "form": 3.4,
+            "form": 3.2,
             "recent_form": [
               12,
               6,
@@ -103527,7 +103527,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 68,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -103596,7 +103596,7 @@
             "multiplier": 1,
             "raw_points": 3,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -103874,7 +103874,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               1,
@@ -103943,7 +103943,7 @@
             "multiplier": 1,
             "raw_points": 8,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -104221,7 +104221,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 45,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -104313,7 +104313,7 @@
             "multiplier": 1,
             "raw_points": 10,
             "minutes": 90,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               3,
@@ -104614,7 +104614,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 28,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               3,
@@ -104798,7 +104798,7 @@
             "multiplier": 0,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               6,
@@ -104915,7 +104915,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 60,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               1,
@@ -104984,7 +104984,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 75,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               8,
@@ -105262,7 +105262,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               0,
@@ -105308,7 +105308,7 @@
             "multiplier": 1,
             "raw_points": 0,
             "minutes": 0,
-            "owned_pct": 36.5,
+            "owned_pct": 36.6,
             "form": 4.2,
             "recent_form": [
               10,
@@ -106266,7 +106266,7 @@
             "multiplier": 1,
             "raw_points": 9,
             "minutes": 80,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [],
             "gw": 1,
@@ -106555,7 +106555,7 @@
             "multiplier": 1,
             "raw_points": 11,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9
@@ -106873,7 +106873,7 @@
             "multiplier": 1,
             "raw_points": 2,
             "minutes": 66,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9,
@@ -107206,7 +107206,7 @@
             "multiplier": 1,
             "raw_points": 6,
             "minutes": 90,
-            "owned_pct": 40.7,
+            "owned_pct": 40.6,
             "form": 0.6,
             "recent_form": [
               9,
@@ -107992,7 +107992,7 @@
             "multiplier": 1,
             "raw_points": 1,
             "minutes": 51,
-            "owned_pct": 7.9,
+            "owned_pct": 7.8,
             "form": 2.0,
             "recent_form": [
               2,
@@ -114532,10 +114532,10 @@
               "l": 4
             },
             "score": 17,
-            "projected_total": 54.2,
+            "projected_total": 54.0,
             "yet_to_play": 7,
             "played": 4,
-            "win_pct": 45.9
+            "win_pct": 46.0
           },
           "b": {
             "name": "Joe Gannitello",
@@ -114546,10 +114546,10 @@
               "l": 4
             },
             "score": 24,
-            "projected_total": 55.7,
+            "projected_total": 55.4,
             "yet_to_play": 7,
             "played": 4,
-            "win_pct": 54.1
+            "win_pct": 54.0
           },
           "live": true,
           "winner": "b",
@@ -114565,10 +114565,10 @@
               "l": 3
             },
             "score": 24,
-            "projected_total": 63.3,
+            "projected_total": 63.8,
             "yet_to_play": 8,
             "played": 3,
-            "win_pct": 67.8
+            "win_pct": 71.0
           },
           "b": {
             "name": "Andrew Romani",
@@ -114579,10 +114579,10 @@
               "l": 3
             },
             "score": 20,
-            "projected_total": 55.5,
+            "projected_total": 54.8,
             "yet_to_play": 7,
             "played": 4,
-            "win_pct": 32.2
+            "win_pct": 29.0
           },
           "live": true,
           "winner": "a",
@@ -114598,10 +114598,10 @@
               "l": 6
             },
             "score": 31,
-            "projected_total": 49.9,
+            "projected_total": 50.1,
             "yet_to_play": 5,
             "played": 6,
-            "win_pct": 6.4
+            "win_pct": 6.3
           },
           "b": {
             "name": "Brady Baxter",
@@ -114612,10 +114612,10 @@
               "l": 6
             },
             "score": 42,
-            "projected_total": 68.9,
+            "projected_total": 69.2,
             "yet_to_play": 6,
             "played": 5,
-            "win_pct": 93.6
+            "win_pct": 93.7
           },
           "live": true,
           "winner": "b",
@@ -114631,10 +114631,10 @@
               "l": 4
             },
             "score": 37,
-            "projected_total": 66.3,
+            "projected_total": 66.1,
             "yet_to_play": 6,
             "played": 5,
-            "win_pct": 96.0
+            "win_pct": 96.3
           },
           "b": {
             "name": "Isaac Sotelo",
@@ -114645,10 +114645,10 @@
               "l": 9
             },
             "score": 30,
-            "projected_total": 45.5,
+            "projected_total": 45.4,
             "yet_to_play": 5,
             "played": 6,
-            "win_pct": 4.0
+            "win_pct": 3.7
           },
           "live": true,
           "winner": "a",
@@ -114664,10 +114664,10 @@
               "l": 4
             },
             "score": 29,
-            "projected_total": 69.0,
+            "projected_total": 69.5,
             "yet_to_play": 8,
             "played": 3,
-            "win_pct": 74.5
+            "win_pct": 75.2
           },
           "b": {
             "name": "Chris Miller",
@@ -114681,7 +114681,7 @@
             "projected_total": 58.4,
             "yet_to_play": 7,
             "played": 4,
-            "win_pct": 25.5
+            "win_pct": 24.8
           },
           "live": true,
           "winner": "a",
@@ -114697,10 +114697,10 @@
               "l": 6
             },
             "score": 27,
-            "projected_total": 62.4,
+            "projected_total": 62.5,
             "yet_to_play": 7,
             "played": 4,
-            "win_pct": 55.9
+            "win_pct": 53.6
           },
           "b": {
             "name": "Iain Abshier",
@@ -114711,10 +114711,10 @@
               "l": 9
             },
             "score": 19,
-            "projected_total": 60.6,
+            "projected_total": 61.0,
             "yet_to_play": 8,
             "played": 3,
-            "win_pct": 44.1
+            "win_pct": 46.4
           },
           "live": true,
           "winner": "a",
@@ -114730,10 +114730,10 @@
               "l": 10
             },
             "score": 35,
-            "projected_total": 58.4,
+            "projected_total": 58.1,
             "yet_to_play": 6,
             "played": 5,
-            "win_pct": 56.3
+            "win_pct": 57.6
           },
           "b": {
             "name": "Kirk Baxter",
@@ -114747,7 +114747,7 @@
             "projected_total": 55.9,
             "yet_to_play": 6,
             "played": 5,
-            "win_pct": 43.7
+            "win_pct": 42.4
           },
           "live": true,
           "winner": "a",
@@ -114763,10 +114763,10 @@
               "l": 9
             },
             "score": 31,
-            "projected_total": 42.5,
+            "projected_total": 42.8,
             "yet_to_play": 5,
             "played": 6,
-            "win_pct": 16.4
+            "win_pct": 12.5
           },
           "b": {
             "name": "Harry Daskalopoulos",
@@ -114776,11 +114776,11 @@
               "d": 0,
               "l": 11
             },
-            "score": 35,
-            "projected_total": 53.2,
+            "score": 37,
+            "projected_total": 55.2,
             "yet_to_play": 5,
             "played": 6,
-            "win_pct": 83.6
+            "win_pct": 87.5
           },
           "live": true,
           "winner": "b",
@@ -114796,10 +114796,10 @@
               "l": 7
             },
             "score": 30,
-            "projected_total": 62.2,
+            "projected_total": 62.3,
             "yet_to_play": 6,
             "played": 5,
-            "win_pct": 63.2
+            "win_pct": 64.0
           },
           "b": {
             "name": "Reggie Mazz",
@@ -114810,10 +114810,10 @@
               "l": 9
             },
             "score": 22,
-            "projected_total": 57.2,
+            "projected_total": 57.1,
             "yet_to_play": 7,
             "played": 4,
-            "win_pct": 36.8
+            "win_pct": 36.0
           },
           "live": true,
           "winner": "a",
@@ -127675,58 +127675,70 @@
   },
   "price_movers": {
     "available": true,
-    "latest_date": "2026-12-12",
-    "previous_date": "2026-12-11",
+    "latest_date": "2026-12-13",
+    "previous_date": "2026-12-12",
     "risers": [
       {
-        "name": "Verbruggen",
-        "club": "BHA",
+        "name": "Gabriel",
+        "club": "ARS",
         "delta_tenths": 1,
-        "price_tenths": 49
+        "price_tenths": 83
       },
       {
-        "name": "Vuskovic",
-        "club": "BHA",
+        "name": "Ajer",
+        "club": "BRE",
         "delta_tenths": 1,
-        "price_tenths": 55
+        "price_tenths": 47
       },
       {
-        "name": "Cunha",
+        "name": "O.Dango",
+        "club": "BRE",
+        "delta_tenths": 1,
+        "price_tenths": 63
+      },
+      {
+        "name": "Mateta",
+        "club": "CRY",
+        "delta_tenths": 1,
+        "price_tenths": 64
+      },
+      {
+        "name": "B.Fernandes",
         "club": "MUN",
         "delta_tenths": 1,
-        "price_tenths": 78
+        "price_tenths": 117
       }
     ],
     "fallers": [
       {
-        "name": "Mbeumo",
+        "name": "Steur",
+        "club": "NEW",
+        "delta_tenths": -1,
+        "price_tenths": 46
+      },
+      {
+        "name": "Baleba",
         "club": "MUN",
         "delta_tenths": -1,
-        "price_tenths": 76
+        "price_tenths": 48
       },
       {
-        "name": "Doku",
-        "club": "MCI",
+        "name": "Okafor",
+        "club": "LEE",
         "delta_tenths": -1,
-        "price_tenths": 74
+        "price_tenths": 57
       },
       {
-        "name": "Ndiaye",
-        "club": "MCI",
-        "delta_tenths": -1,
-        "price_tenths": 56
-      },
-      {
-        "name": "Barcola",
-        "club": "LIV",
-        "delta_tenths": -1,
-        "price_tenths": 80
-      },
-      {
-        "name": "Maeda",
+        "name": "Scherpen",
         "club": "IPS",
         "delta_tenths": -1,
-        "price_tenths": 51
+        "price_tenths": 43
+      },
+      {
+        "name": "Lecomte",
+        "club": "FUL",
+        "delta_tenths": -1,
+        "price_tenths": 39
       }
     ]
   },
@@ -133577,12 +133589,6 @@
             "count": 11
           },
           {
-            "name": "Neto",
-            "position": "MID",
-            "club_id": 6,
-            "count": 10
-          },
-          {
             "name": "Rogers",
             "position": "MID",
             "club_id": 6,
@@ -133593,6 +133599,18 @@
             "position": "DEF",
             "club_id": 17,
             "count": 9
+          },
+          {
+            "name": "Neto",
+            "position": "MID",
+            "club_id": 6,
+            "count": 9
+          },
+          {
+            "name": "Anderson",
+            "position": "MID",
+            "club_id": 15,
+            "count": 8
           },
           {
             "name": "Jacquet",
@@ -133617,12 +133635,6 @@
             "position": "GKP",
             "club_id": 14,
             "count": 6
-          },
-          {
-            "name": "Anderson",
-            "position": "MID",
-            "club_id": 15,
-            "count": 6
           }
         ],
         "differential": [
@@ -133644,7 +133656,7 @@
             "name": "Neto",
             "position": "MID",
             "club_id": 6,
-            "count": 10,
+            "count": 9,
             "owners": 1
           },
           {
@@ -133653,6 +133665,13 @@
             "club_id": 17,
             "count": 9,
             "owners": 2
+          },
+          {
+            "name": "Anderson",
+            "position": "MID",
+            "club_id": 15,
+            "count": 8,
+            "owners": 1
           },
           {
             "name": "Jacquet",
@@ -133665,13 +133684,6 @@
             "name": "A.Becker",
             "position": "GKP",
             "club_id": 14,
-            "count": 6,
-            "owners": 1
-          },
-          {
-            "name": "Anderson",
-            "position": "MID",
-            "club_id": 15,
             "count": 6,
             "owners": 1
           },
